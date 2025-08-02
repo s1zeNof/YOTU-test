@@ -1,0 +1,118 @@
+{
+    "type_options": [
+        "Mantenimiento piscina comunidad",
+        "Puesta en funcionamiento piscina",
+        "Limpieza puntual de piscina",
+        "Otros servicios de mantenimiento de piscinas"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Mantenimiento piscina comunidad",
+                        "Puesta en funcionamiento piscina",
+                        "Limpieza puntual de piscina",
+                        "Otros servicios de mantenimiento de piscinas"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Frecuencia de mantenimiento?",
+            "type": "radio",
+            "name": "maintenance_frequency",
+            "label": "¿Con qué frecuencia necesita el mantenimiento?",
+            "options": [
+                "Semanal",
+                "Quincenal",
+                "Mensual",
+                "Única vez",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Mantenimiento piscina comunidad"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de limpieza?",
+            "type": "radio",
+            "name": "cleaning_type",
+            "label": "¿Qué tipo de limpieza necesita?",
+            "options": [
+                "Limpieza completa",
+                "Limpieza de filtro",
+                "Limpieza de fondo",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Limpieza puntual de piscina"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe el trabajo que necesitas realizar",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para gestionar su solicitud.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

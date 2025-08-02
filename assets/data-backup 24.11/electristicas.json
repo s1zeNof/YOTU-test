@@ -1,0 +1,181 @@
+{
+    "type_options": [
+        "Reformar instalación eléctrica vivienda o local",
+        "Otros trabajos en electricidad",
+        "Boletines instalaciones eléctricas",
+        "Reformar instalación eléctrica edificio",
+        "Instalar iluminación LED",
+        "Revisar instalación eléctrica",
+        "Instalar punto de recarga para coche eléctrico",
+        "Otros servicios de electricidad"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "],
+            "required": false
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Reformar instalación eléctrica vivienda o local",
+                        "Otros trabajos en electricidad",
+                        "Boletines instalaciones eléctricas",
+                        "Reformar instalación eléctrica edificio",
+                        "Instalar iluminación LED",
+                        "Revisar instalación eléctrica",
+                        "Instalar punto de recarga para coche eléctrico",
+                        "Otros servicios de electricidad"
+                    ],
+                    "required": false
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": false
+                }
+            ]
+        },
+        {
+            "step_title": "¿Tipo de reforma?",
+            "type": "radio",
+            "name": "reform_type",
+            "label": "¿Qué tipo de reforma necesita?",
+            "options": [
+                "Reforma completa",
+                "Ampliación de puntos de luz",
+                "Cambio de cableado",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": [
+                    "Reformar instalación eléctrica vivienda o local",
+                    "Reformar instalación eléctrica edificio"
+                ]
+            },
+            "required": false
+        },
+        {
+            "step_title": "¿Tipo de boletín?",
+            "type": "radio",
+            "name": "certificate_type",
+            "label": "¿Qué tipo de boletín necesita?",
+            "options": [
+                "Boletín para alta de suministro",
+                "Boletín de reconocimiento",
+                "Boletín de baja tensión",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Boletines instalaciones eléctricas"
+            },
+            "required": false
+        },
+        {
+            "step_title": "¿Tipo de iluminación LED?",
+            "type": "radio",
+            "name": "led_type",
+            "label": "¿Qué tipo de iluminación LED necesita?",
+            "options": [
+                "Iluminación interior",
+                "Iluminación exterior",
+                "Iluminación decorativa",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Instalar iluminación LED"
+            },
+            "required": false
+        },
+        {
+            "step_title": "¿Revisión completa o parcial?",
+            "type": "radio",
+            "name": "inspection_scope",
+            "label": "¿Qué tipo de revisión necesita?",
+            "options": [
+                "Revisión completa",
+                "Revisión parcial",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Revisar instalación eléctrica"
+            },
+            "required": false
+        },
+        {
+            "step_title": "¿Ubicación del punto de recarga?",
+            "type": "radio",
+            "name": "charging_point_location",
+            "label": "¿Dónde se instalará el punto de recarga?",
+            "options": [
+                "Garaje privado",
+                "Garaje comunitario",
+                "Aparcamiento exterior",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Instalar punto de recarga para coche eléctrico"
+            },
+            "required": false
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe el trabajo que necesitas realizar",
+            "required": false
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para gestionar su solicitud.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "required": false
+        }
+    ]
+}

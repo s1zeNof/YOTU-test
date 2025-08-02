@@ -1,0 +1,374 @@
+{
+    "type_options": [
+        "Hacer instalación eléctrica obra nueva",
+        "Reformar instalación eléctrica vivienda o local",
+        "Otros trabajos en electricidad",
+        "Boletines instalaciones eléctricas",
+        "Reformar instalación eléctrica edificio",
+        "Instalar iluminación LED",
+        "Revisar instalación eléctrica",
+        "Instalar punto de recarga para coche eléctrico"
+    ],
+    "steps": [
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas",
+            "options": [
+                "Boletín instalación",
+                "Instalar cableado",
+                "Instalar cuadro central",
+                "Instalar enchufes",
+                "Instalar luces led",
+                "Instalar puntos de luz",
+                "Pequeños trabajos albañilería",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Hacer instalación eléctrica obra nueva", "Reformar instalación eléctrica vivienda o local"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda/local",
+            "type": "radio",
+            "name": "tipo_de_vivienda",
+            "options": [
+                "Apartamento",
+                "Casa Adosada",
+                "Casa Unifamiliar",
+                "Local comercial",
+                "Nave industrial",
+                "Oficina",
+                "Piso",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Hacer instalación eléctrica obra nueva", "Reformar instalación eléctrica vivienda o local", "Otros trabajos en electricidad", "Boletines instalaciones eléctricas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas de la vivienda/local?",
+            "type": "radio",
+            "name": "medidas_de_la_vivienda",
+            "options": [
+                "Menos de 50 m2",
+                "Entre 50 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Hacer instalación eléctrica obra nueva", "Reformar instalación eléctrica vivienda o local", "Otros trabajos en electricidad", "Boletines instalaciones eléctricas", "Revisar instalación eléctrica" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas",
+            "options": [
+                "Boletín instalación",
+                "Cambio de fusibles",
+                "Cambio interruptor regulador de luz",
+                "Instalar apliques",
+                "Instalar cableado",
+                "Instalar cuadro central",
+                "Instalar electrodoméstico",
+                "Instalar enchufes",
+                "Instalar focos plafón",
+                "Instalar lámparas de techo",
+                "Instalar puntos de luz",
+                "Instalar termostato",
+                "Reponer diferencial",
+                "Reponer magnetotérmico",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos en electricidad"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Para qué se necesita el certificado?",
+            "type": "radio",
+            "name": "certificado",
+            "options": [
+                "Nuevo contrato de suministro",
+                "Cambio de potencia",
+                "Cambio de titularidad contrato de suministro",
+                "Renovar certificado de la instalación",
+                "Otra opción",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Boletines instalaciones eléctricas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuándo se reformó por última vez la instalación?",
+            "type": "radio",
+            "name": " reformó_por_última",
+            "options": [
+                "Es una instalación nueva",
+                "De 5 a 10 años",
+                "De 11 a 20 años",
+                "De 21 a 30 años",
+                "30 años o más",
+                "Nunca ha sido reformada",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Boletines instalaciones eléctricas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas",
+            "options": [
+                "Boletín instalación",
+                "Cambiar cuadro central",
+                "Instalar cableado",
+                "Instalar enchufes",
+                "Instalar luces led",
+                "Instalar puntos de luz",
+                "Instalar sensores movimiento",
+                "Pequeños trabajos albañilería",
+                "Revisar instalación eléctrica",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Reformar instalación eléctrica edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Nº de plantas del edificio?",
+            "type": "radio",
+            "name": "Nº_de_plantas",
+            "options": [
+                "Entre 1 y 2 Plantas",
+                "Entre 3 y 4 Plantas",
+                "Entre 5 y 7 Plantas",
+                "Más de 7 Plantas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reformar instalación eléctrica edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Nº de viviendas?",
+            "type": "radio",
+            "name": "Nº_de_viviendas",
+            "options": [
+                "Entre 1 y 2 Viviendas",
+                "Entre 3 y 4 Viviendas",
+                "Más de 4 Viviendas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reformar instalación eléctrica edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Nº de locales?",
+            "type": "radio",
+            "name": "Nº_de_locales",
+            "options": [
+                "1 Local",
+                "2 Locales",
+                "Mas de 2 Locales",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reformar instalación eléctrica edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Nº de garajes?",
+            "type": "radio",
+            "name": "Nº_de_garajes",
+            "options": [
+                "1 Garaje",
+                "2 Garajes",
+                "Mas de 2 Garajes",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reformar instalación eléctrica edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿En cuántas estancias quieres instalar la iluminación?",
+            "type": "radio",
+            "name": "iluminación",
+            "options": [
+                "1 estancia",
+                "2 estancias",
+                "3 estancias",
+                "Mas de 3 estancias",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar iluminación LED"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tipo de iluminación quieres instalar?",
+            "type": "checkbox",
+            "name": "tipo_de_iluminación",
+            "options": [
+                "Ambiental",
+                "En el techo",
+                "En el suelo",
+                "Colgante",
+                "Decoración",
+                "Exterior",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar iluminación LED"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Dispones de vehículo eléctrico?",
+            "type": "radio",
+            "name": "de_vehículo_eléctrico",
+            "options": [
+                "Sí, tengo un o varios vehículos eléctricos",
+                "Sí, aunque aún estoy pendiente de la entrega",
+                "No, pero estoy considerando adquirirlo"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar punto de recarga para coche eléctrico"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántos puntos de carga quieres instalar?",
+            "type": "radio",
+            "name": "puntos_de_carga",
+            "options": [
+                "1",
+                "2-5",
+                "6-10",
+                "Mas de 10",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar punto de recarga para coche eléctrico"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿En qué tipo de plaza de garaje es la instalación?",
+            "type": "radio",
+            "name": "tipo_de_plaza_de_garaje",
+            "options": [
+                "Garaje comercial",
+                "Garaje comunitario",
+                "Garaje privado",
+                "Otras plazas de parking",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar punto de recarga para coche eléctrico"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Distancia del contador a la plaza de garaje?",
+            "type": "radio",
+            "name": "distancia_del_contador_a_la_plaza_de_garaje",
+            "options": [
+                "0 - 10 m2",
+                "11 - 25 m2",
+                "25 - 50 m2",
+                "mas de 50 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar punto de recarga para coche eléctrico"]
+            },
+            "required": true
+        },
+        
+       
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

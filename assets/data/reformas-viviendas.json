@@ -1,0 +1,129 @@
+{
+    "type_options": [
+        "Reformas viviendas",
+        "Reformas parcial (2 - 3 estancias)",
+        "Proyecto y reforma vivienda"
+    ],
+    "steps": [
+        {
+            "step_title": "Tipo de vivienda",
+            "type": "radio",
+            "name": "housing_type",
+            "options": [
+                "Piso",
+                "Apartamento",
+                "Casa adosada",
+                "Casa privada",
+                "Estudio",
+                "Otro tipo de vivienda"
+            ]
+        },
+        {
+            "step_title": "Sabes el tamano de la casa?",
+            "type": "radio",
+            "name": "house_size",
+            "options": [
+                "Entre 35 y 50 m2",
+                "Entre 51 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Mas de 100 m2",
+                "No lo se"
+            ]
+        },
+        {
+            "step_title": "Necesitas hacer cambios en el diseño de tu hogar?",
+            "type": "radio",
+            "name": "design_changes",
+            "options": [
+                "Si",
+                "No",
+                "Necesitar consejo"
+            ]
+        },
+        {
+            "step_title": "¿Qué estancias quieres reformar?",
+            "type": "checkbox",
+            "name": "rooms_to_renovate",
+            "options": [
+                "Aseo/s",
+                "Bano/s",
+                "Buhardilla",
+                "Cocina",
+                "Dormitorio/s",
+                "Salon",
+                "Sotano",
+                "Terraza",
+                "Otros"
+            ]
+        },
+        {
+            "step_title": "¿Qué quieres incluir en esta renovacion?",
+            "type": "checkbox",
+            "name": "renovation_includes",
+            "options": [
+                "Aislamiento",
+                "Alicatados",
+                "Calefaccion",
+                "Electricidad",
+                "Fontaneria",
+                "Parquet",
+                "Pintura",
+                "Puerta/s",
+                "Suelos",
+                "Ventana/s",
+                "Yeso/Pladur",
+                "Otros"
+            ]
+        },
+        {
+            "step_title": "¿Quien eres?",
+            "type": "radio",
+            "name": "client_type",
+            "options": [
+                "Soy el propietario",
+                "Alquilo piso con permiso para reformar",
+                "Estoy en la etapa de comprar una casa y quiero obtener un presupuesto"
+            ]
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Mas de 3 meses"
+            ]
+        },
+        {
+            "step_title": "Para pronosticárselo más fácil a un profesional, describe lo que necesitas",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "placeholder": "Describe lo que necesitas hacer"
+        },
+        {
+            "step_title": "Como le gustaria que le contactaramos?",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Telefono",
+                "WhatsApp"
+            ]
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

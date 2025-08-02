@@ -1,0 +1,218 @@
+{
+    "type_options": [
+        "Instalar toldo vivienda",
+        "Instalar toldo local comercial",
+        "Reparar toldo",
+        "Otros trabajos de toldos",
+        "Pérgolas",
+        "Cambiar tela toldo"
+    ],
+    "steps": [
+        {
+            "step_title": "Tipo de toldo",
+            "type": "radio",
+            "name": "tipo_toldo",
+            "options": [
+                "Capota",
+                "De brazo",
+                "Extensible",
+                "Velas",
+                "Vertical",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Instalar toldo vivienda",
+                    "Instalar toldo local comercial"
+                ]
+            },
+            "required": true,
+            "css_class": "step-tipo-toldo"
+        },
+        {
+            "step_title": "Medidas de ancho",
+            "type": "radio",
+            "name": "medidas_ancho",
+            "options": [
+                "Menos de 1 m",
+                "Entre 1 y 2 m",
+                "Más de 2 m",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Instalar toldo vivienda",
+                    "Instalar toldo local comercial",
+                    "Reparar toldo",
+                    "Otros trabajos de toldos",
+                    "Pérgolas",
+                    "Cambiar tela toldo"
+                ]
+            },
+            "required": true,
+            "css_class": "step-medidas-ancho"
+        },
+        {
+            "step_title": "Medidas de largo",
+            "type": "radio",
+            "name": "medidas_largo",
+            "options": [
+                "Menos de 2 m",
+                "Entre 2 y 4 m",
+                "Más de 4 m",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Instalar toldo vivienda",
+                    "Instalar toldo local comercial",
+                    "Reparar toldo",
+                    "Otros trabajos de toldos",
+                    "Pérgolas",
+                    "Cambiar tela toldo"
+                ]
+            },
+            "required": true,
+            "css_class": "step-medidas-largo"
+        },
+        {
+            "step_title": "Tipo de vivienda",
+            "type": "radio",
+            "name": "tipo_vivienda",
+            "options": [
+                "Apartamento",
+                "Casa adosada",
+                "Casa unifamiliar",
+                "Piso",
+                "Otro"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar toldo vivienda"]
+            },
+            "required": true,
+            "css_class": "step-tipo-vivienda"
+        },
+        {
+            "step_title": "Tipo de vivienda/local",
+            "type": "radio",
+            "name": "tipo_vivienda_local",
+            "options": [
+                "Apartamento",
+                "Casa adosada",
+                "Casa unifamiliar",
+                "Local comercial",
+                "Oficina",
+                "Piso",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Pérgolas"]
+            },
+            "required": true,
+            "css_class": "step-tipo-vivienda-local"
+        },
+        {
+            "step_title": "Tipo de tela",
+            "type": "radio",
+            "name": "tipo_tela",
+            "options": [
+                "Lona acrílica",
+                "Lona de fibra de vidrio",
+                "Lona de PVC",
+                "Lona textil",
+                "Tejidos microperforados",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Cambiar tela toldo"]
+            },
+            "required": true,
+            "css_class": "step-tipo-tela"
+        },
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesarios",
+            "options": [
+                "Cambiar anclajes",
+                "Cambiar tela",
+                "Cambiar ubicación de toldo",
+                "Revisar automatismo",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reparar toldo"]
+            },
+            "required": true,
+            "css_class": "step-servicios-necesarios"
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Instalar toldo vivienda",
+                    "Instalar toldo local comercial",
+                    "Reparar toldo",
+                    "Otros trabajos de toldos",
+                    "Pérgolas",
+                    "Cambiar tela toldo"
+                ]
+            },
+            "required": true,
+            "css_class": "step-work-timeline"
+        },
+        {
+            "step_title": "Para proneserlo más fácil a un profesional, describe lo que necesitas",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "placeholder": "Describe el trabajo que necesitas realizar",
+            "depends_on": {
+                "work_type": [
+                    "Instalar toldo vivienda",
+                    "Instalar toldo local comercial",
+                    "Reparar toldo",
+                    "Otros trabajos de toldos",
+                    "Pérgolas",
+                    "Cambiar tela toldo"
+                ]
+            },
+            "required": true,
+            "css_class": "step-description-and-photos"
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para gestionar su solicitud.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

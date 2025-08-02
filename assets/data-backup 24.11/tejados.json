@@ -1,0 +1,182 @@
+{
+    "type_options": [
+        "Reforma integral tejado edificio",
+        "Pequeña reforma tejado casa (unifamiliar)",
+        "Pequeña reforma tejado edificio",
+        "Instalar panel sándwich tejado",
+        "Retelar tejado",
+        "Cambiar algunas tejas",
+        "Instalar o cambiar tejas nuevas",
+        "Aislar tejado"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Reforma integral tejado edificio",
+                        "Pequeña reforma tejado casa (unifamiliar)",
+                        "Pequeña reforma tejado edificio",
+                        "Instalar panel sándwich tejado",
+                        "Retelar tejado",
+                        "Cambiar algunas tejas",
+                        "Instalar o cambiar tejas nuevas",
+                        "Aislar tejado"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                },
+                {
+                    "type": "radio",
+                    "name": "work_type",
+                    "label": "Selecciona el tipo de trabajo que más se adapte:",
+                    "options": [
+                        "Reforma completa",
+                        "Reforma parcial",
+                        "Instalación nueva",
+                        "Sustitución",
+                        "Aislamiento",
+                        "Otros trabajos"
+                    ],
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Superficie del tejado?",
+            "type": "radio",
+            "name": "roof_surface",
+            "label": "¿Cuál es la superficie del tejado?",
+            "options": [
+                "Menos de 50 m²",
+                "Entre 50 y 100 m²",
+                "Más de 100 m²",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": [
+                    "Reforma integral tejado edificio",
+                    "Pequeña reforma tejado casa (unifamiliar)",
+                    "Pequeña reforma tejado edificio"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de panel sándwich?",
+            "type": "radio",
+            "name": "sandwich_panel_type",
+            "label": "¿Tipo de panel sándwich?",
+            "options": [
+                "Panel de madera",
+                "Panel de metal",
+                "Otros materiales",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Instalar panel sándwich tejado"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de teja?",
+            "type": "radio",
+            "name": "tile_type",
+            "label": "¿Tipo de teja?",
+            "options": [
+                "Teja cerámica",
+                "Teja de hormigón",
+                "Teja metálica",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": [
+                    "Retelar tejado",
+                    "Cambiar algunas tejas",
+                    "Instalar o cambiar tejas nuevas"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuántas tejas necesitas cambiar o instalar?",
+            "type": "radio",
+            "name": "tile_quantity",
+            "label": "¿Cuántas tejas necesitas?",
+            "options": [
+                "1-10",
+                "11-30",
+                "Más de 30",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": [
+                    "Cambiar algunas tejas",
+                    "Instalar o cambiar tejas nuevas"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

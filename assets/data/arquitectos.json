@@ -1,0 +1,225 @@
+{
+    "type_options": [
+        "Proyecto nueva construcción",
+        "Legalizar vivienda",
+        "Proyecto de rehabilitación",
+        "Proyecto de reforma",
+        "Proyecto local u oficina",
+        "Proyecto pequeña modificación estructural"
+    ],
+    "steps": [
+       
+        {
+            "step_title": "¿Tipo de casa?",
+            "type": "radio",
+            "name": "tipo_de_casa",
+            "options": [
+                "Aislada",
+                "Entre medianeras",
+                "Pareada / Adosada"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto nueva construcción", "Proyecto de rehabilitación" ]
+            },
+            "required": true
+        },
+        
+         {
+            "step_title": "¿Nº de plantas?",
+            "type": "radio",
+            "name": "plantas",
+            "options": [
+                "Planta baja",
+                "1 Planta",
+                "2 Plantas",
+                "Más de 2 plantas",
+                "No lo sé"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto nueva construcción", "Legalizar vivienda", "Proyecto de rehabilitación", "Proyecto de reforma", "Proyecto local u oficina"]
+            },
+            "required": true
+        },
+        
+         {
+            "step_title": "¿Superficie total de la casa?",
+            "type": "radio",
+            "name": "superficie_total",
+            "options": [
+                "Entre 35 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Entre 101 y 200 m2",
+                "Más de 200 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto nueva construcción", "Legalizar vivienda", "Proyecto de rehabilitación", "Proyecto de reforma"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántas habitaciones?",
+            "type": "radio",
+            "name": "habitaciones",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5 o mas"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto nueva construcción", "Proyecto de rehabilitación"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesitas empresa constructora?",
+            "type": "radio",
+            "name": "empresa_constructora",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto nueva construcción", "Proyecto de reforma"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué estilos te interesan?",
+            "type": "checkbox",
+            "name": "estilos",
+            "options": [
+                "Bioclimática",
+                "Clásica",
+                "Cubica",
+                "Diseno",
+                "Ecologica",
+                "Minimalista",
+                "Moderna",
+                "Rustica"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto de rehabilitación"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Se mantiene la distribución actual de la vivienda?",
+            "type": "radio",
+            "name": "la_distribución_actual",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto de reforma", "Proyecto local u oficina", "Proyecto pequeña modificación estructural"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Tipo de vivienda?",
+            "type": "radio",
+            "name": "tipo_de_vivienda",
+            "options": [
+                "Apartamento",
+                "Casa Adosada",
+                "Casa Unifamiliar",
+                "Estudio",
+                "Piso",
+                "Otro tipo de Vivienda",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto de reforma", "Proyecto pequeña modificación estructural"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Superficie total del edificio?",
+            "type": "radio",
+            "name": "superficie_total_del_edificio",
+            "options": [
+                "Menos de 15 m2",
+                "Entre 15 y 55 m2",
+                "Entre 56 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto local u oficina"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesitas mano de obra para la reforma?",
+            "type": "radio",
+            "name": "mano_de_obra",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto local u oficina"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

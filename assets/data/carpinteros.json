@@ -1,0 +1,314 @@
+{
+    "type_options": [
+        "Instalar puerta corredera empotrada",
+        "Instalar o cambiar carpintería madera",
+        "Reparar carpintería madera",
+        "Hacer mueble a medida",
+        "Instalar puerta de seguridad",
+        "Otros trabajos de carpintería de madera",
+        "Instalar o cambiar ventanas o puertas madera"
+    ],
+    "steps": [
+       
+        {
+            "step_title": "Tipo de puerta",
+            "type": "radio",
+            "name": "tipo_de_puerta",
+            "options": [
+                "Ciega",
+                "Con vidriera",
+                "Todavía no lo sé"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar puerta corredera empotrada"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Acabado",
+            "type": "checkbox",
+            "name": "acabado",
+            "options": [
+                "Haya",
+                "Nogal",
+                "Pino",
+                "Roble",
+                "Sapelly",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar puerta corredera empotrada", "Hacer mueble a medida"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Anchura del hueco?",
+            "type": "radio",
+            "name": "anchura_del_hueco",
+            "options": [
+                "Menos de 80 cm",
+                "Entre 80 y 100 cm",
+                "Más de 100 cm",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar puerta corredera empotrada", "Instalar puerta de seguridad"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Altura del hueco?",
+            "type": "radio",
+            "name": "altura_del_hueco",
+            "options": [
+                "Menos de 2,2 m",
+                "Más de 2,2 m",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar puerta corredera empotrada", "Instalar puerta de seguridad"]
+            },
+            "required": true
+        },
+        
+         {
+            "step_title": "¿Qué necesitas cambiar?",
+            "type": "checkbox",
+            "name": "necesitas_cambiar",
+            "options": [
+                "Barandilla/s",
+                "Cancela/s",
+                "Mampara/s",
+                "Persianas",
+                "Puerta/s",
+                "Ventana/s",
+                "Cercos o jambas en puerta/s",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar carpintería madera" ] 
+            },
+            "required": true
+        },
+        
+         
+        {
+            "step_title": "¿Cuántas unidades?",
+            "type": "radio",
+            "name": "unidades2",
+            "options": [
+                "1 unidad",
+                "Entre 2 y 4 Unidades",
+                "Más de 4 Unidades",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar carpintería madera", "Hacer mueble a medida"] 
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Con qué características?",
+            "type": "checkbox",
+            "name": "características2",
+            "options": [
+                "Con rótura de puente térmico",
+                "Basculante",
+                "Corredera",
+                "Oscilobatiente",
+                "Practicable",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar carpintería madera"] 
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tipo de carpintería?",
+            "type": "checkbox",
+            "name": "tipo_de_carpintería",
+            "options": [
+                "Barandilla/s",
+                "Cancela/s",
+                "Mampara/s",
+                "Persianas",
+                "Puerta/s",
+                "Ventana/s",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Reparar carpintería madera" ] 
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué necesitas?",
+            "type": "checkbox",
+            "name": "necesitas5",
+            "options": [
+                "Adaptar carpintería",
+                "Aislar carpintería",
+                "Ajustar carpintería",
+                "Cambiar cierres",
+                "Cambiar cristales",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Reparar carpintería madera" ] 
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de mueble",
+            "type": "checkbox",
+            "name": "tipo_de_mueble",
+            "options": [
+                "Cabecero",
+                "Cama",
+                "Comoda",
+                "Estanterias",
+                "Mesa",
+                "Silla",
+                "Vitrina",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Hacer mueble a medida" ] 
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda/local",
+            "type": "radio",
+            "name": "tipo_de_vivienda3",
+            "options": [
+                "Apartamento",
+                "Casa adosada",
+                "Casa unifamiliar",
+                "Comunidad vecinos",
+                "Estudio",
+                "Local comercial",
+                "Nave industrial",
+                "Oficina",
+                "Piso",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar puerta de seguridad", "Otros trabajos de carpintería de madera"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas2?",
+            "options": [
+                "Adaptar hueco en encimera",
+                "Barandilla/s",
+                "Cancela/s",
+                "Mampara/s",
+                "Reparar persiana/s",
+                "Reparar puerta/s",
+                "Reparar ventana/s",
+                "Cercos o jambas en puerta/s",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de carpintería de madera" ] 
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Quieres puertas, ventanas o ambas?",
+            "type": "radio",
+            "name": "Qué_necesita2",
+            "options": [
+                "Puertas",
+                "Ventanas",
+                "Ambas"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar ventanas o puertas madera"] 
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Las quieres en pvc o puedes considerar otros materiales (aluminio, Madera)?",
+            "type": "radio",
+            "name": "materiales2",
+            "options": [
+                "Las quiero en PVC",
+                "Puedo considerar otros materiales también"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar ventanas o puertas madera"] 
+            },
+            "required": true
+        },
+       
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "depends_on": {
+                "work_type": ["Desratización",
+        "Fumigación o desinsectación",
+        "Desinfección",
+        "Plan de control de plagas",
+        "Tratar carcoma y/o termitas"]
+            },
+            "required": false
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

@@ -1,0 +1,121 @@
+{
+    "type_options": [
+        "Mantenimiento piscina unifamiliar",
+        "Mantenimiento piscina comunidad",
+        "Puesta en funcionamiento piscina",
+        "Limpieza puntual de piscina"
+    ],
+    "steps": [
+        {
+            "step_title": "¿Medidas de la piscina?",
+            "type": "radio",
+            "name": "medidas_de_la_piscina",
+            "options": [
+                "Menos de 15 m2",
+                "Entre 15 y 25 m2",
+                "Entre 26 y 36 m2",
+                "Más de 36 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Mantenimiento piscina unifamiliar", "¿Qué servicios necesitas?"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "maintenance_frequency",
+            "options": [
+                "Llenado de piscina",
+                "Ajustar sistema depuración",
+                "Limpieza de piscina",
+                "Mantenimiento periódico",
+                "Suministro de productos piscinas",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Mantenimiento piscina unifamiliar", "¿Qué servicios necesitas?"]
+            },
+            "required": true
+        },
+        
+        
+        {
+            "step_title": "¿Tipo de limpieza?",
+            "type": "radio",
+            "name": "cleaning_type",
+            "options": [
+                "Limpieza completa",
+                "Limpieza de filtro",
+                "Limpieza de fondo",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Limpieza puntual de piscina"
+            },
+            "required": true,
+            "css_class": "step-cleaning-type"
+        },
+        
+        
+        
+        
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true,
+            "css_class": "step-work-timeline"
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "placeholder": "Describe el trabajo que necesitas realizar",
+            "required": true,
+            "css_class": "step-description-and-photos"
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Mantenimiento piscina comunidad",
+                    "Puesta en funcionamiento piscina",
+                    "Limpieza puntual de piscina",
+                    "Otros servicios de mantenimiento de piscinas"
+                ]
+            },
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

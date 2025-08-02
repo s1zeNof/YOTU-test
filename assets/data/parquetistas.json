@@ -1,0 +1,193 @@
+{
+    "type_options": [
+        "Poner parquet o tarima vivienda",
+        "Lijar (acuchillar) y barnizar parquet",
+        "Otros trabajos de parquet"
+    ],
+    "steps": [
+        
+        {
+            "step_title": "¿Cuántos metros?",
+            "type": "radio",
+            "name": "metros",
+            "options": [
+                "Entre 35 y 50 m2",
+                "Entre 51 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Poner parquet o tarima vivienda", "Lijar (acuchillar) y barnizar parquet" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿De qué tipo?",
+            "type": "radio",
+            "name": "tipo",
+            "options": [
+                "Parquet de madera",
+                "Suelo laminado",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Poner parquet o tarima vivienda" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Para qué uso?",
+            "type": "checkbox",
+            "name": "para_qué_uso",
+            "options": [
+                "Cocina y/o baño",
+                "Dormitorio/s",
+                "Escaleras",
+                "Exterior",
+                "Pasillo/s",
+                "Salón",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Poner parquet o tarima vivienda" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Te interesa alguna marca?",
+            "type": "radio",
+            "name": "marca",
+            "options": [
+                "Alcalagres",
+                "Pergo",
+                "Quick Step",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Poner parquet o tarima vivienda" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿En qué zonas hay que acuchillar?",
+            "type": "checkbox",
+            "name": "qué_zonas_hay_que_acuchillar",
+            "options": [
+                "Cocina y/o baño",
+                "Dormitorio/s",
+                "Escaleras",
+                "Exterior",
+                "Pasillo/s",
+                "Salón",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Lijar (acuchillar) y barnizar parquet"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda/local",
+            "type": "radio",
+            "name": "tipo_de_vivienda",
+            "options": [
+                "Casa unifamiliar",
+                "Comunidad de vecinos",
+                "Local comercial",
+                "Piso",
+                "Oficina",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Lijar (acuchillar) y barnizar parquet"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicio necesitas?",
+            "type": "radio",
+            "name": "servicio_necesitas",
+            "options": [
+                "Cambiar 2 o 3 piezas",
+                "Poner o cambiar rodapíes",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de parquet"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántos metros?",
+            "type": "radio",
+            "name": " metros",
+            "options": [
+                "Menos de 10 m2",
+                "Entre 11 y 25 m2",
+                "Más de 26 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de parquet"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

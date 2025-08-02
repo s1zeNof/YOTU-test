@@ -1,0 +1,167 @@
+{
+    "type_options": [
+        "Hacer instalación completa fontanería",
+        "Cambiar fontanería cocina o baño",
+        "Otros trabajos de fontanería",
+        "Desatascar tuberías",
+        "Revisar instalaciones agua",
+        "Reparar bajantes",
+        "Instalar grifo con sensor o con pedal",
+        "Instalar o reparar ósmosis inversa (depurador de agua)",
+        "Instalar o reparar descalcificador",
+        "Detector y reparar fugas de agua",
+        "Otros servicios de fontanería"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Hacer instalación completa fontanería",
+                        "Cambiar fontanería cocina o baño",
+                        "Otros trabajos de fontanería",
+                        "Desatascar tuberías",
+                        "Revisar instalaciones agua",
+                        "Reparar bajantes",
+                        "Instalar grifo con sensor o con pedal",
+                        "Instalar o reparar ósmosis inversa (depurador de agua)",
+                        "Instalar o reparar descalcificador",
+                        "Detector y reparar fugas de agua",
+                        "Otros servicios de fontanería"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Superficie a instalar o cambiar?",
+            "type": "radio",
+            "name": "installation_surface",
+            "label": "¿Cuál es la superficie aproximada?",
+            "options": [
+                "Menos de 5 m²",
+                "Entre 5 y 10 m²",
+                "Más de 10 m²",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": [
+                    "Hacer instalación completa fontanería",
+                    "Cambiar fontanería cocina o baño"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de grifo?",
+            "type": "radio",
+            "name": "tap_type",
+            "label": "¿Qué tipo de grifo desea instalar?",
+            "options": [
+                "Sensor",
+                "Pedal",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Instalar grifo con sensor o con pedal"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Necesita descalcificador o depurador de agua?",
+            "type": "radio",
+            "name": "water_softener_type",
+            "label": "¿Qué equipo de tratamiento de agua desea instalar o reparar?",
+            "options": [
+                "Ósmosis inversa (depurador de agua)",
+                "Descalcificador",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": [
+                    "Instalar o reparar ósmosis inversa (depurador de agua)",
+                    "Instalar o reparar descalcificador"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Requiere detección de fugas de agua?",
+            "type": "radio",
+            "name": "leak_detection",
+            "label": "¿Necesita servicios de detección de fugas?",
+            "options": [
+                "Sí",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Detector y reparar fugas de agua"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe el trabajo que necesitas realizar",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para gestionar su solicitud.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

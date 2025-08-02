@@ -1,0 +1,110 @@
+{
+    "type_options": [
+        "Electricidad",
+        "Gas",
+        "Agua",
+        "Electricidad y gas",
+        "Electricidad y agua",
+        "Gas y agua",
+        "Electricidad, gas y agua"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita cambiar?",
+                    "options": [
+                        "Electricidad",
+                        "Gas",
+                        "Agua",
+                        "Electricidad y gas",
+                        "Electricidad y agua",
+                        "Gas y agua",
+                        "Electricidad, gas y agua"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                },
+                {
+                    "type": "text",
+                    "name": "current_provider",
+                    "label": "Proveedor actual:",
+                    "placeholder": "Ingrese el nombre de su proveedor actual",
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Motivo del cambio?",
+            "type": "radio",
+            "name": "reason_for_change",
+            "label": "¿Cuál es el motivo del cambio de compañía?",
+            "options": [
+                "Mejorar tarifas",
+                "Problemas de servicio",
+                "Cambio de domicilio",
+                "Otros"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo deseas realizar el cambio?",
+            "type": "radio",
+            "name": "change_timeline",
+            "label": "¿Cuándo deseas realizar el cambio?",
+            "options": [
+                "Lo antes posible",
+                "Dentro de 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del servicio requerido",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe el cambio que necesitas realizar",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para gestionar su solicitud.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

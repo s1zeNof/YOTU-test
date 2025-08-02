@@ -1,0 +1,242 @@
+{
+    "type_options": [
+        "Instalación aire acondicionado",
+        "Instalar equipos aire acondicionado (sin suministro)",
+        "Reparar aire acondicionado",
+        "Otros trabajos de aire acondicionado",
+        "Instalar aire acondicionado (con preinstalación hecha)"
+    ],
+    "steps": [
+        {
+            "step_title": "¿Dónde se realizará la instalación?",
+            "type": "radio",
+            "name": "installation_location",
+            "options": ["Apartamento", "Casa", "Local comercial", "Nave industrial", "Oficina", "Piso", "Otros"],
+            "depends_on": {
+                "work_type": [
+                    "Instalación aire acondicionado"
+                ]
+            },
+            "required": true,
+            "css_class": "step-installation-location"
+        },
+                {
+            "step_title": "¿Qué características necesitas?",
+            "type": "checkbox",
+            "name": "features_needed",
+            "options": ["1 Split", "2 Splits", "Aire centralizado", "Bajo consumo", "Bomba calor", "Multisplit", "No lo sé, necesito asesoramiento"],
+            "depends_on": {
+                "work_type": ["Instalar aire acondicionado (con preinstalación hecha)"]
+            },
+            "required": true,
+            "css_class": "step-features-needed"
+        },
+        {
+            "step_title": "¿Medidas de la vivienda/local?",
+            "type": "radio",
+            "name": "property_size",
+            "options": [
+                "Menos de 50 m2",
+                "Entre 50 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Instalación aire acondicionado",
+                    "Instalar aire acondicionado (con preinstalación hecha)"
+                ]
+            },
+            "required": true,
+            "css_class": "step-property-size"
+        },
+        {
+            "step_title": "¿Metros del compresor al split?",
+            "type": "radio",
+            "name": "compressor_to_split_distance",
+            "options": [
+                "Menos de 3 m",
+                "Entre 3 y 6 m",
+                "Entre 7 y 14 m",
+                "Más de 14 m",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Instalación aire acondicionado",
+                    "Instalar equipos aire acondicionado (sin suministro)"
+                ]
+            },
+            "required": true,
+            "css_class": "step-compressor-to-split"
+        },
+        {
+            "step_title": "¿Qué características necesitas?",
+            "type": "radio",
+            "name": "features_needed",
+            "options": ["1 Split", "2 Splits", "Aire centralizado", "Bajo consumo", "Bomba calor", "Multisplit", "No lo sé, necesito asesoramiento"],
+            "depends_on": {
+                "work_type": ["Instalación aire acondicionado"]
+            },
+            "required": true,
+            "css_class": "step-features-needed"
+        },
+        {
+            "step_title": "¿Dónde quieres instalar el equipo?",
+            "type": "radio",
+            "name": "equipment_install_location",
+            "options": ["Apartamento", "Casa", "Local comercial", "Nave industrial", "Oficina", "Piso", "Otros"],
+            "depends_on": {
+                "work_type": ["Instalar equipos aire acondicionado (sin suministro)"]
+            },
+            "required": true,
+            "css_class": "step-equipment-install-location"
+        },
+        {
+            "step_title": "¿Te interesa alguna marca?",
+            "type": "radio",
+            "name": "brand_interest",
+            "options": ["Bosh", "Daikin", "Fujitsu", "Panasonic", "Saunier Duval", "Vaillant", "Otras", "No lo sé, necesito asesoramiento"],
+            "depends_on": {
+                "work_type": [
+                    "Instalación aire acondicionado",
+                    "Instalar equipos aire acondicionado (sin suministro)",
+                    "Instalar aire acondicionado (con preinstalación hecha)"
+                ]
+            },
+            "required": true,
+            "css_class": "step-brand-interest"
+        },
+        {
+            "step_title": "¿Qué tipo de reparación hay que realizar?",
+            "type": "checkbox",
+            "name": "repair_type",
+            "options": [
+                "Cambiar compresor",
+                "Cambiar placas",
+                "Fuga de gas",
+                "No se enciende",
+                "Pierde agua",
+                "Recargar gas",
+                "Otros",
+                "No lo sé, necesito a un experto"
+            ],
+            "depends_on": {
+                "work_type": ["Reparar aire acondicionado"]
+            },
+            "required": true,
+            "css_class": "step-repair-type"
+        },
+        
+        {
+            "step_title": "¿Qué tipo de reparación hay que realizar?",
+            "type": "checkbox",
+            "name": "repair_type",
+            "options": [
+                "Cargar aire",
+                "Limpiar filtros",
+                "Mover compresor",
+                "Mover split",
+                "Revisión y puesta a punto",
+                "Sustitución de filtros",
+                "Otros",
+                "No lo sé, necesito a un experto"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de aire acondicionado"]
+            },
+            "required": true,
+            "css_class": "step-repair-type"
+        },
+        
+        {
+            "step_title": "¿Marca del equipo?",
+            "type": "radio",
+            "name": "marca_equipo_type",
+            "options": [
+                "Bosh",
+                "Daikin",
+                "Fujitsu",
+                "Panasonic",
+                "Saunier Duval",
+                "Vaillant",
+                "Otras",
+                "No lo sé, necesito asesoramiento"
+
+            ],
+            "depends_on": {
+                "work_type": ["Reparar aire acondicionado", "Otros trabajos de aire acondicionado"]
+            },
+            "required": true
+        },
+        
+        
+        
+        {
+            "step_title": "¿Qué tipo de trabajo necesitas?",
+            "type": "radio",
+            "name": "other_work_type",
+            "options": [
+                "Limpieza",
+                "Mantenimiento preventivo",
+                "Otros (Especificar)"
+            ],
+            "depends_on": {
+                "work_type": ["none"]
+            },
+            "required": true,
+            "css_class": "step-other-work-type"
+        },
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Mas de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "depends_on": {
+                "work_type": ["Instalación aire acondicionado", "Instalar equipos aire acondicionado (sin suministro)", "Reparar aire acondicionado", "Otros trabajos de aire acondicionado", "Instalar aire acondicionado (con preinstalación hecha)"]
+            },
+            "required": false
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

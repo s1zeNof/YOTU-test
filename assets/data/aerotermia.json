@@ -1,0 +1,95 @@
+{
+    "type_options": [
+        "Instalación aerotermia",
+        "Reparar aerotermia"
+    ],
+    "steps": [
+       
+        {
+            "step_title": "¿Dónde quieres realizar la instalación?",
+            "type": "radio",
+            "name": "installation_location",
+            "options": [
+                "Piso",
+                "Oficinas",
+                "Casa urbana",
+                "Otros"
+                
+            ]
+        },
+        {
+            "step_title": "Sabes el tamano de la area?",
+            "type": "radio",    
+            "name": "area_size",
+            "options": [
+                "Menos de 90 m2",
+                "Entre 90 y 150 m2",
+                "Entre 151 y 250 m2",
+                "Mas de 250 m2",
+                "No lo se"
+                
+            ]
+        },
+        {
+            "step_title": "Para que quieres instalar esto?",
+            "type": "radio",
+            "name": "installation_purpose",
+            "options": [
+                "Agua caliente sanitaria",
+                "Refrigeración",
+                "Radiadores",
+                "Suelo radiante",
+                "Otros",
+                "No lo se"
+            ]
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Mas de 3 meses"
+            ]
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "depends_on": {
+                "work_type": ["Instalación aerotermia",
+        "Reparar aerotermia"]
+            },
+            "required": false
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

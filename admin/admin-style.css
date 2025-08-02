@@ -1,0 +1,135 @@
+.yotu-verification-container {
+    background-color: #ffffff;
+    border: 1px solid #ccd0d4;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.yotu-verification-container h2 {
+    margin-top: 0;
+    font-size: 24px;
+    border-bottom: 1px solid #ccd0d4;
+    padding-bottom: 10px;
+}
+
+.yotu-verification-container p {
+    font-size: 16px;
+    color: #333333;
+}
+
+.yotu-verification-container a {
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.yotu-verification-container a:hover {
+    text-decoration: underline;
+}
+
+.yotu-verification-field {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.yotu-verification-field label {
+    font-weight: bold;
+    color: #444444;
+}
+
+.yotu-verification-field span {
+    color: #555555;
+}
+
+.yotu-back-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #0073aa;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.yotu-back-button:hover {
+    background-color: #005177;
+}
+
+
+
+
+/**/
+
+
+
+    .yotu-verification-container {
+        background: #fff;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 20px;
+        max-width: 800px;
+        margin: 20px auto;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .yotu-verification-container h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #e5e5e5;
+        padding-bottom: 10px;
+    }
+
+    .yotu-verification-field {
+        margin-bottom: 15px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .yotu-verification-field label {
+        font-weight: bold;
+        width: 30%;
+    }
+
+    .yotu-verification-field span {
+        width: 65%;
+    }
+
+    .yotu-back-button {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background-color: #007cba;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 4px;
+        font-weight: bold;
+    }
+
+    .yotu-back-button:hover {
+        background-color: #005a9c;
+    }
+
+    .form-table {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .form-table th {
+        text-align: left;
+        font-weight: bold;
+        padding: 10px 15px;
+        border-bottom: 1px solid #e5e5e5;
+    }
+
+    .form-table td {
+        padding: 10px 15px;
+        border-bottom: 1px solid #e5e5e5;
+    }
+
+    .button {
+        margin-right: 10px;
+    }
+

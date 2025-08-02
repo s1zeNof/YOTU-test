@@ -1,0 +1,230 @@
+{
+    "type_options": [
+        "Desratización",
+        "Fumigación o desinsectación",
+        "Desinfección",
+        "Plan de control de plagas",
+        "Tratar carcoma y/o termitas",
+        "Ascensores"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Desratización",
+                        "Fumigación o desinsectación",
+                        "Desinfección",
+                        "Plan de control de plagas",
+                        "Tratar carcoma y/o termitas",
+                        "Ascensores"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "03560",
+                    "required": true
+                },
+                {
+                    "type": "radio",
+                    "name": "work_type",
+                    "label": "Selecciona el tipo de trabajo que más se adapte:",
+                    "options": [
+                        "Instalar ascensor en edificio",
+                        "Instalar ascensor en unifamiliar",
+                        "Actualizar ascensor",
+                        "Sustituir ascensor",
+                        "Instalar salvaescaleras",
+                        "Instalar montacargas",
+                        "Otros trabajos de ascensores"
+                    ],
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Número de paradas?",
+            "type": "radio",
+            "name": "stops_number",
+            "label": "¿Número de paradas?",
+            "options": [
+                "Entre 1 y 2 Paradas",
+                "Entre 3 y 4 Paradas",
+                "Entre 5 y 7 Paradas",
+                "Más de 7 Paradas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Instalar ascensor en edificio",
+                    "Instalar montacargas"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Para cuántas personas?",
+            "type": "radio",
+            "name": "person_capacity",
+            "label": "¿Para cuántas personas?",
+            "options": [
+                "Menos de 3 Personas",
+                "Entre 3 y 6 Personas",
+                "Más de 6 Personas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Instalar ascensor en edificio",
+                    "Instalar montacargas"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Dónde se realizará la instalación?",
+            "type": "radio",
+            "name": "installation_location",
+            "label": "¿Dónde se realizará la instalación?",
+            "options": [
+                "Comunidad de vecinos",
+                "Local comercial",
+                "Oficinas",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": "Instalar ascensor en edificio"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "services_needed",
+            "label": "¿Qué servicios necesitas?",
+            "options": [
+                "Actualizar cabina",
+                "Añadir parada",
+                "Cambiar motor",
+                "Cambiar puertas",
+                "Puesta en marcha",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Actualizar ascensor"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Recorrido a salvar?",
+            "type": "radio",
+            "name": "save_distance",
+            "label": "¿Recorrido a salvar?",
+            "options": [
+                "Menos de 3 m",
+                "Entre 3 y 6 m",
+                "Entre 7 y 10 m",
+                "Más de 10 m",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Instalar salvaescaleras"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Dónde se instalará el salvaescaleras?",
+            "type": "radio",
+            "name": "save_installation_location",
+            "label": "¿Dónde se instalará el salvaescaleras?",
+            "options": [
+                "Comunidad de vecinos",
+                "Local comercial",
+                "Vivienda individual",
+                "Oficinas",
+                "Espacio o edificio público",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": "Instalar salvaescaleras"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Marca?",
+            "type": "radio",
+            "name": "elevator_brand",
+            "label": "¿Marca?",
+            "options": [
+                "Eninter",
+                "Orona",
+                "Otis",
+                "Thyssen",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Otros trabajos de ascensores"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para pronosticárselo más fácil a un profesional, describe lo que necesitas:",
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

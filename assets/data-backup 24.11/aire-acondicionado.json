@@ -1,0 +1,170 @@
+{
+    "type_options": [
+        "Instalación aire acondicionado",
+        "Instalar equipos aire acondicionado (sin suministro)",
+        "Reparar aire acondicionado",
+        "Otros trabajos de aire acondicionado",
+        "Instalar aire acondicionado (con preinstalación hecha)"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "¿Dónde se realizará la instalación?",
+            "type": "radio",
+            "name": "installation_location",
+            "label": "Selecciona dónde se realizará la instalación:",
+            "options": ["Vivienda", "Local"],
+            "depends_on": {
+                "work_type": [
+                    "Instalación aire acondicionado",
+                    "Instalar aire acondicionado (con preinstalación hecha)"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Medidas de la vivienda/local?",
+            "type": "radio",
+            "name": "property_size",
+            "label": "Selecciona las medidas de la vivienda/local:",
+            "options": [
+                "Menos de 50 m²",
+                "Entre 50 m² y 100 m²",
+                "Más de 100 m²"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Instalación aire acondicionado",
+                    "Instalar aire acondicionado (con preinstalación hecha)"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Metros del compresor al split?",
+            "type": "radio",
+            "name": "compressor_to_split_distance",
+            "label": "Selecciona la distancia del compresor al split:",
+            "options": [
+                "Menos de 3 metros",
+                "Entre 3 y 6 metros",
+                "Más de 6 metros"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Instalación aire acondicionado",
+                    "Instalar equipos aire acondicionado (sin suministro)"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Qué características necesitas?",
+            "type": "radio",
+            "name": "features_needed",
+            "label": "Selecciona las características que necesitas:",
+            "options": ["Frío", "Frío/Calor"],
+            "depends_on": {
+                "work_type": ["Instalación aire acondicionado"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Dónde quieres instalar el equipo?",
+            "type": "radio",
+            "name": "equipment_install_location",
+            "label": "Selecciona dónde quieres instalar el equipo:",
+            "options": ["Vivienda", "Local"],
+            "depends_on": {
+                "work_type": ["Instalar equipos aire acondicionado (sin suministro)"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Te interesa alguna marca?",
+            "type": "radio",
+            "name": "brand_interest",
+            "label": "¿Te interesa alguna marca?",
+            "options": ["Sí", "No"],
+            "depends_on": {
+                "work_type": [
+                    "Instalación aire acondicionado",
+                    "Instalar equipos aire acondicionado (sin suministro)",
+                    "Instalar aire acondicionado (con preinstalación hecha)"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Qué tipo de reparación hay que realizar?",
+            "type": "radio",
+            "name": "repair_type",
+            "label": "Selecciona el tipo de reparación que necesitas:",
+            "options": [
+                "Revisión general",
+                "Reparación de compresor",
+                "Cambio de filtro"
+            ],
+            "depends_on": {
+                "work_type": ["Reparar aire acondicionado"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Qué tipo de trabajo necesitas?",
+            "type": "radio",
+            "name": "other_work_type",
+            "label": "Selecciona el tipo de trabajo que necesitas:",
+            "options": [
+                "Limpieza",
+                "Mantenimiento preventivo",
+                "Otros (Especificar)"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de aire acondicionado"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "Selecciona cuándo quieres realizar el trabajo:",
+            "options": ["Lo antes posible", "En una semana", "En un mes"],
+            "required": true
+        },
+        {
+            "step_title": "Para facilitar el proceso, describe lo que necesitas",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Describe lo que necesitas hacer:",
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "¿Cómo te gustaría que te contactáramos?",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": ["Por teléfono", "Por correo electrónico"],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Su anuncio está listo para su publicación.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza! Su solicitud ha sido publicada exitosamente."
+        }
+    ]
+}

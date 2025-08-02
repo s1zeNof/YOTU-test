@@ -1,0 +1,180 @@
+{
+    "type_options": [
+        "Reforma local comercial",
+        "Proyecto y reforma local comercial",
+        "Instalar mampara protectora"
+    ],
+    "steps": [
+        {
+            "step_title": "¿Se mantiene la distribución actual del local?",
+            "type": "radio",
+            "name": "la_distribución_actual",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma local comercial", "Proyecto y reforma local comercial"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué cambios se harán en esta reforma?",
+            "type": "checkbox",
+            "name": "cambios_se_harán ",
+            "options": [
+                "Aire Acondicionado",
+                "Alicatados",
+                "Calefacción",
+                "Electricidad",
+                "Fontanería",
+                "Insonorización",
+                "Parquet",
+                "Pintura",
+                "Puerta/s",
+                "Suelos",
+                "Ventana/s",
+                "Yeso / Pladur",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma local comercial", "Proyecto y reforma local comercial" ]
+            },
+            "required": true
+        },
+        
+        
+        
+        {
+            "step_title": "¿Tienes proyecto de reforma?",
+            "type": "radio",
+            "name": "proyecto_de_reforma",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma local comercial" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Sabes las medidas del local?",
+            "type": "radio",
+            "name": "las_medidas_del_local",
+            "options": [
+                "Menos de 15 m2",
+                "Entre 15 y 55 m2",
+                "Entre 56 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma local comercial", "Proyecto y reforma local comercial" ]
+            },
+            "required": true
+        },
+        
+        
+        {
+            "step_title": "Material de la mampara",
+            "type": "radio",
+            "name": "material_de_la_mampara",
+            "options": [
+                "Metacrilato",
+                "Vidrio templado",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar mampara protectora" ]
+            },
+            "required": true
+        },
+        
+          {
+            "step_title": "¿Cuántas unidades necesitas instalar?",
+            "type": "radio",
+            "name": "unidades_necesitas_instalar?",
+            "options": [
+                "1 o 2 mamparas",
+                "3 o mas mamparas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar mampara protectora" ]
+            },
+            "required": true
+        },
+        
+         {
+            "step_title": "¿Necesitas instalación o instalación y suministro?",
+            "type": "radio",
+            "name": "instalación_o_instalación_y_suministro??",
+            "options": [
+                "Instalación y suministro",
+                "Sólo Instalación",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar mampara protectora" ]
+            },
+            "required": true
+        },
+       
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Mas de 3 meses"
+            ],
+            "required": true
+        },
+     {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma local comercial",
+        "Proyecto y reforma local comercial",
+        "Instalar mampara protectora"]
+            },
+            "required": false
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

@@ -1,0 +1,169 @@
+{
+    "type_options": [
+        "Construir porche",
+        "Trabajos varios de albañilería (o reforma)",
+        "Construir estructura de casa",
+        "Revestir",
+        "Embaldosar / alicatar"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Construir porche",
+                        "Trabajos varios de albañilería (o reforma)",
+                        "Construir estructura de casa",
+                        "Revestir",
+                        "Embaldosar / alicatar"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                },
+                {
+                    "type": "radio",
+                    "name": "work_type",
+                    "label": "Selecciona el tipo de trabajo que más se adapte:",
+                    "options": [
+                        "Construcción desde cero",
+                        "Reparación",
+                        "Renovación",
+                        "Revestimiento",
+                        "Embaldosado / Alicatado",
+                        "Otros trabajos de albañilería"
+                    ],
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Superficie a construir o renovar?",
+            "type": "radio",
+            "name": "construction_surface",
+            "label": "¿Cuál es la superficie aproximada?",
+            "options": [
+                "Menos de 50 m²",
+                "Entre 50 y 100 m²",
+                "Más de 100 m²",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Construir porche",
+                    "Construir estructura de casa"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de revestimiento?",
+            "type": "radio",
+            "name": "coating_type",
+            "label": "¿Tipo de revestimiento?",
+            "options": [
+                "Pintura",
+                "Azulejos",
+                "Paneles",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Revestir"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Material de construcción?",
+            "type": "radio",
+            "name": "construction_material",
+            "label": "¿Material de construcción?",
+            "options": [
+                "Ladrillo",
+                "Hormigón",
+                "Madera",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Construir estructura de casa"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Superficie a embaldosar o alicatar?",
+            "type": "radio",
+            "name": "tiling_surface",
+            "label": "¿Cuál es la superficie a embaldosar o alicatar?",
+            "options": [
+                "Menos de 10 m²",
+                "Entre 10 y 20 m²",
+                "Más de 20 m²",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Embaldosar / alicatar"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

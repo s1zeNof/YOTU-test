@@ -1,0 +1,261 @@
+{
+    "type_options": [
+        "Embaldosar / alicatar",
+        "Construir porche",
+        "Trabajos varios de albañilería (o reforma)",
+        "Construir estructura de casa",
+        "Revestir"
+    ],
+    "steps": [
+
+         {
+            "step_title": "Tipo de vivienda/local",
+            "type": "radio",
+            "name": "tipo_de_vivienda2",
+            "options": [
+                "Apartamento",
+                "Casa adosada",
+                "Casa unifamiliar",
+                "Comunidad vecinos",
+                "Estudio",
+                "Local comercial",
+                "Nave industrial",
+                "Oficina",
+                "Piso",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Embaldosar / alicatar" ]
+            },
+            "required": true
+        },     
+        
+        {
+            "step_title": "¿Medidas de la zona a alicatar/solar?",
+            "type": "radio",
+            "name": "medidas_de_la_zona_a_alicatar/solar",
+            "options": [
+                "Menos de 50 m2",
+                "Entre 50 y 110 m2",
+                "Entre 110 y 290 m2",
+                "Más 290 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Embaldosar / alicatar" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda/local",
+            "type": "radio",
+            "name": "tipo_de_vivienda3",
+            "options": [
+                "Casa adosada",
+                "Casa unifamiliar",
+                "Local comercial",
+                "Terrazza",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Construir porche" ]
+            },
+            "required": true
+        },     
+        
+          {
+            "step_title": "¿Cuántas horas de albañil crees que necesitas?",
+            "type": "radio",
+            "name": "horas_de_albañil",
+            "options": [
+                "Menos de 2 horas",
+                "Entre 3 y 8 horas",
+                "Entre 8 y 16 horas",
+                "Más de 16 horas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Trabajos varios de albañilería (o reforma)" ]
+            },
+            "required": true
+        },   
+        
+           {
+            "step_title": "¿Necesitas licencia de obra?",
+            "type": "radio",
+            "name": "licencia",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Trabajos varios de albañilería (o reforma)" ]
+            },
+            "required": true
+        },     
+        
+           {
+            "step_title": "¿Superficie útil de la vivienda?",
+            "type": "radio",
+            "name": "superficie_útil",
+            "options": [
+                "Entre 35 y 50 m2",
+                "Entre 51 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Construir estructura de casa" ]
+            },
+            "required": true
+        },  
+        
+         {
+            "step_title": "Nº de plantas",
+            "type": "radio",
+            "name": "Nº_de_plantas",
+            "options": [
+                "Planta baja",
+                "1 Planta",
+                "2 Plantas",
+                "Más de 2 Plantas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Construir estructura de casa" ]
+            },
+            "required": true
+        },  
+         
+          {
+            "step_title": "¿Cuántas habitaciones?",
+            "type": "radio",
+            "name": "cuántas_habitaciones",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5 o mas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Construir estructura de casa" ]
+            },
+            "required": true
+        },  
+        
+          {
+            "step_title": "¿Necesitas proyecto de construcción?",
+            "type": "radio",
+            "name": "proyecto_de_construcción",
+            "options": [
+                "Si",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Construir estructura de casa" ]
+            },
+            "required": true
+        }, 
+        
+         {
+            "step_title": "¿Sabes las medidas de las estancias a pintar?",
+            "type": "radio",
+            "name": "las_medidas_de_las_estancias",
+            "options": [
+                "Menos de 15 m2",
+                "Entre 15 y 55 m2",
+                "Entre 56 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Revestir" ]
+            },
+            "required": true
+        },  
+     
+         {
+            "step_title": "¿En que estado se encuentran las superficies?",
+            "type": "radio",
+            "name": "estado_las_superficies",
+            "options": [
+                "En buen estado",
+                "Necesitan bastante reparación (múltiples grietas o agujeros)",
+                "Necesitan poca reparación (algunas grietas o agujeros)",
+                "Se trata de obra nueva",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Revestir" ]
+            },
+            "required": true
+        },  
+        
+         {
+            "step_title": "El espacio se encuentra vacío de muebles",
+            "type": "radio",
+            "name": "espacio_se_encuentra_vacío_de_muebles",
+            "options": [
+                "Sí",
+                "No, hay que realizar el trabajo con los muebles dentro",
+                "No, pero se podría vaciar"
+            ],
+            "depends_on": {
+                "work_type": ["Revestir" ]
+            },
+            "required": true
+        },  
+     
+
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+       {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

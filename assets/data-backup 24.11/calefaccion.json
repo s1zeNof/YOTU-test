@@ -1,0 +1,172 @@
+{
+    "type_options": [
+        "Instalar calefacción general/varias opciones",
+        "Instalar suelo radiante",
+        "Mantenimiento calefacción",
+        "Cambiar caldera",
+        "Instalar radiadores",
+        "Instalar o cambiar termo eléctrico",
+        "Instalar o cambiar calentador gas",
+        "Instalar caldera biomasa (pellets)",
+        "Otros trabajos de calefacción",
+        "Cambiar caldera gas",
+        "Cambiar caldera gasoil",
+        "Otros"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Instalar calefacción general/varias opciones",
+                        "Instalar suelo radiante",
+                        "Mantenimiento calefacción",
+                        "Cambiar caldera",
+                        "Instalar radiadores",
+                        "Instalar o cambiar termo eléctrico",
+                        "Instalar o cambiar calentador gas",
+                        "Instalar caldera biomasa (pellets)",
+                        "Otros trabajos de calefacción",
+                        "Cambiar caldera gas",
+                        "Cambiar caldera gasoil",
+                        "Otros"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Tipo de calefacción?",
+            "type": "radio",
+            "name": "heating_type",
+            "label": "¿Qué tipo de calefacción desea instalar?",
+            "options": [
+                "Radiadores",
+                "Suelo radiante",
+                "Caldera",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Instalar calefacción general/varias opciones"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de caldera?",
+            "type": "radio",
+            "name": "boiler_type",
+            "label": "¿Qué tipo de caldera necesita?",
+            "options": [
+                "Gas",
+                "Gasoil",
+                "Biomasa (pellets)",
+                "Eléctrica",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": [
+                    "Cambiar caldera",
+                    "Instalar caldera biomasa (pellets)",
+                    "Cambiar caldera gas",
+                    "Cambiar caldera gasoil"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de mantenimiento?",
+            "type": "radio",
+            "name": "maintenance_type",
+            "label": "¿Qué tipo de mantenimiento necesita?",
+            "options": [
+                "Revisión general",
+                "Limpieza",
+                "Reparación",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Mantenimiento calefacción"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cantidad de radiadores?",
+            "type": "radio",
+            "name": "radiator_quantity",
+            "label": "¿Cuántos radiadores necesita instalar?",
+            "options": [
+                "1-3 radiadores",
+                "4-6 radiadores",
+                "Más de 6 radiadores",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Instalar radiadores"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe el trabajo que necesitas realizar",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para gestionar su solicitud.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

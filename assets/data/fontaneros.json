@@ -1,0 +1,325 @@
+{
+    "type_options": [
+        "Instalar o cambiar sanitarios",
+        "Hacer instalación completa fontanería",
+        "Cambiar fontanería cocina o baño",
+        "Otros trabajos de fontanería",
+        "Desatascar tuberías",
+        "Boletines instalaciones agua",
+        "Reparar bajantes",
+        "Instalar grifo con sensor o con pedal",
+        "Instalar o reparar ósmosis inversa (depurador de agua)",
+        "Instalar o reparar descalcificador",
+        "Detector y reparar fugas de agua"
+    ],
+    "steps": [
+       
+        {
+            "step_title": "¿Es reforma u obra nueva?",
+            "type": "radio",
+            "name": "reforma_u_obra_nueva",
+            "options": [
+                "Baño a reformar",
+                "Baño ya en obras",
+                "Obra nueva"
+            ],
+            "depends_on": {
+                "work-type": [ "Instalar o cambiar sanitarios"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas del baño?",
+            "type": "radio",
+            "name": "medidas_del_baño",
+            "options": [
+                "Entre 2 y 3 m2",
+                "Entre 4 y 5 m2",
+                "Entre 6 y 7 m2",
+                "Más de 7 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work-type": [ "Instalar o cambiar sanitarios"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué sanitario/s se cambian?",
+            "type": "checkbox",
+            "name": "sanitario",
+            "options": [
+                "Bidet",
+                "Inodoro",
+                "Lavabo",
+                "Otros"
+            ],
+            "depends_on": {
+                "work-type": [ "Instalar o cambiar sanitarios"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas",
+            "options": [
+                "Conectar acometida",
+                "Cambiar grifos",
+                "Cambiar sanitarios",
+                "Cambiar tuberías",
+                "Instalación saneamiento",
+                "Instalar tomas de agua",
+                "Instalar tuberías",
+                "Otros"
+            ],
+            "depends_on": {
+                "work-type": [ "Hacer instalación completa fontanería"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda/local",
+            "type": "radio",
+            "name": "tipo_de_vivienda",
+            "options": [
+                "Apartamento",
+                "Casa Adosada",
+                "Casa Unifamiliar",
+                "Estudio",
+                "Local comercial",
+                "Nave industrial",
+                "Oficina",
+                "Piso",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Hacer instalación completa fontanería", "Boletines instalaciones agua"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas de la vivienda/local?",
+            "type": "radio",
+            "name": "medidas_de_la_vivienda",
+            "options": [
+                "Menos de 50 m2",
+                "Entre 50 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Hacer instalación completa fontanería"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tomas hay que cambiar?",
+            "type": "checkbox",
+            "name": "tomas",
+            "options": [
+                "Fregadero",
+                "Lavadora",
+                "Lavavajillas",
+                "Termo",
+                "Otros"
+            ],
+            "depends_on": {
+                "work-type": [ "Cambiar fontanería cocina o baño"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Incluye cambio de grifería?",
+            "type": "radio",
+            "name": "grifería",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Cambiar fontanería cocina o baño"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas",
+            "options": [
+                "Cambiar grifo",
+                "Comprobar presión",
+                "Instalar descalcificador",
+                "Limpieza tuberías de cal",
+                "Reparación o instalación de grifería",
+                "Reparación o instalación de latiguillos",
+                "Reparación o instalación de llaves de paso",
+                "Reparación o sustitución bote sinfónico",
+                "Reparación o sustitución de cisterna",
+                "Reparación o sustitución de manguetón",
+                "Revisar fugas",
+                "Revisar por problemas de olores",
+                "Revisar por problemas de presión",
+                "Otros"
+            ],
+            "depends_on": {
+                "work-type": [ "Otros trabajos de fontanería"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas de la vivienda/local?",
+            "type": "radio",
+            "name": "medidas_de_la_vivienda",
+            "options": [
+                "Menos de 50 m2",
+                "Entre 51 y 75 m2",
+                "Entre 76 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Boletines instalaciones agua"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tipo de grifo necesitas?",
+            "type": "radio",
+            "name": "tipo_de_grifo",
+            "options": [
+                "Grifo con sensor",
+                "Grifo con pedal",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar grifo con sensor o con pedal"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántas unidades necesitas instalar?",
+            "type": "radio",
+            "name": "unidades_instalar",
+            "options": [
+                "1 grifo",
+                "2 grifos",
+                "3 o más grifos",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar grifo con sensor o con pedal"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Dónde necesitas la instalación?",
+            "type": "radio",
+            "name": "instalación",
+            "options": [
+                "Instalaciones deportivas",
+                "Local comercial",
+                "Local de restauración",
+                "Oficinas",
+                "Vivienda",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar grifo con sensor o con pedal"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesitas la máquina o ya la tienes comprada?",
+            "type": "radio",
+            "name": "la_máquina",
+            "options": [
+                "Sí, quiero que el profesional proporcione la máquina",
+                "No, ya dispongo de una máquina comprada",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o reparar ósmosis inversa (depurador de agua)", "Instalar o reparar descalcificador"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Dónde se va a realizar la instalación?",
+            "type": "radio",
+            "name": "realizar_la_instalación",
+            "options": [
+                "Vivienda",
+                "Local comercial",
+                "Nave Industrial",
+                "Oficinas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o reparar ósmosis inversa (depurador de agua)","Instalar o reparar descalcificador"]
+            },
+            "required": true
+        },
+        
+       {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

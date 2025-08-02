@@ -1,0 +1,365 @@
+{
+    "type_options": [
+        "Limpieza vivienda o local",
+        "Limpieza comunidades",
+        "Limpieza oficinas",
+        "Limpieza de obra",
+        "Limpieza de cristales",
+        "Otros trabajos de limpieza"
+    ],
+    "steps": [
+        
+        {
+            "step_title": "Tipo de vivienda",
+            "type": "radio",
+            "name": "Tipo_de_vivienda",
+            "options": [
+                "Apartamento",
+                "Casa Adosada",
+                "Casa Unifamiliar",
+                "Piso",
+                "Local comercial",
+                "Otro tipo de Vivienda"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza vivienda o local", "Limpieza de obra" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas de la vivienda/local?",
+            "type": "radio",
+            "name": "medidas",
+            "options": [
+                "Entre 35 y 50 m2",
+                "Entre 51 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza vivienda o local" , "Limpieza de obra"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Número de habitaciones?",
+            "type": "radio",
+            "name": "habitaciones",
+            "options": [
+                "1 Habitación",
+                "2 habitaciones",
+                "3 habitaciones",
+                "Más de 3 Habitaciones"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza vivienda o local", "Limpieza de obra"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Número de baños?",
+            "type": "radio",
+            "name": "baños",
+            "options": [
+                "1 Bano",
+                "2 Banos",
+                "Mas de 2 banos"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza vivienda o local", "Limpieza de obra"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesitas limpiar mobiliario o la vivienda está vacía?",
+            "type": "radio",
+            "name": "disponibilidad_de_muebles",
+            "options": [
+                "La vivienda está vacía de mobiliario",
+                "Hay muy pocos muebles",
+                "Muebles incluidos",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza vivienda o local", "Limpieza de obra"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda",
+            "type": "checkbox",
+            "name": "Tipo_de_vivienda2",
+            "options": [
+                "Limpieza entrada",
+                "Limpieza escalera",
+                "Limpieza zonas comunes",
+                "Sacar basura",
+                "Otro"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza comunidades"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Frecuencia de la limpieza?",
+            "type": "radio",
+            "name": "¿Frecuencia_de_la_limpieza?",
+            "options": [
+                "Diaria",
+                "De lunes a viernes",
+                "2 o 3 veces por semana",
+                "Semanal",
+                "Quincenal",
+                "Limpieza puntual",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza comunidades", "Limpieza oficinas", "Limpieza de cristales"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Nº de plantas del edificio??",
+            "type": "radio",
+            "name": "Nº_de_plantas",
+            "options": [
+                "Entre 1 y 2 Plantas",
+                "Entre 3 y 4 Plantas",
+                "Entre 5 y 7 Plantas",
+                "Más de 7 Plantas"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza comunidades"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Nº de vecinos en la comunidad?",
+            "type": "radio",
+            "name": "Nº_de_vecinos",
+            "options": [
+                "Entre 1 y 2 Vecinos",
+                "Entre 3 y 4 Vecinos",
+                "Más de 4 Vecinos",
+                "No lo sé"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza comunidades"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Incluye garaje?",
+            "type": "radio",
+            "name": "garaje",
+            "options": [
+                "Si",
+                "No"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza comunidades"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda",
+            "type": "checkbox",
+            "name": "Tipo_de_vivienda3",
+            "options": [
+                "Limpieza cristales",
+                "Limpieza puestos de trabajo",
+                "Limpieza recepción",
+                "Limpieza zonas comunes",
+                "Sacar basura",
+                "Otro"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza oficinas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas de la oficina?",
+            "type": "checkbox",
+            "name": "¿Medidas_de_la_oficina?",
+            "options": [
+                "Menos de 15 m2",
+                "Menos de 15 m2",
+                "Entre 56 y 100 m2",
+                "Más de 100 m2"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza oficinas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Nº de puestos de trabajo?",
+            "type": "checkbox",
+            "name": "Nº_de_puestos_de_trabajo",
+            "options": [
+                "Menos de 6 Personas",
+                "Entre 6 y 60 Personas",
+                "Entre 61 y 150 Personas",
+                "Más de 150 Personas",
+                "No lo sé"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza oficinas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda",
+            "type": "radio",
+            "name": "Tipo_de_vivienda4",
+            "options": [
+                "Obra nueva",
+                "Reforma integral de la vivienda",
+                "Reforma parcial vivienda",
+                "Trabajos de pintura",
+                "Otro"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza de obra"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda",
+            "type": "radio",
+            "name": "Tipo_de_vivienda5",
+            "options": [
+                "Apartamento",
+                "Casa Adosada",
+                "Casa Unifamiliar",
+                "Comunidad vecinos",
+                "Nave industrial",
+                "Oficina",
+                "Piso",
+                "Local comercial",
+                "Otro tipo de Vivienda"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza de cristales"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Hay fácil acceso?",
+            "type": "radio",
+            "name": "fácil acceso",
+            "options": [
+                "Sí, una escalera es suficiente",
+                "No, son convenientes otros medios",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Limpieza de cristales"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Dónde se va a realizar la limpieza?",
+            "type": "radio",
+            "name": "limpieza",
+            "options": [
+                "Vivienda",
+                "Oficina",
+                "Local comercial",
+                "Comunidad Vecinos",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de limpieza"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Frecuencia de la limpieza?",
+            "type": "radio",
+            "name": "Frecuencia_de_la_limpieza",
+            "options": [
+                "Puntual (1 sola vez)",
+                "Periódica (más de una vez)",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de limpieza"]
+            },
+            "required": true
+        },
+        
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "depends_on": {
+                "work_type": ["Desratización",
+        "Fumigación o desinsectación",
+        "Desinfección",
+        "Plan de control de plagas",
+        "Tratar carcoma y/o termitas"]
+            },
+            "required": false
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

@@ -1,0 +1,252 @@
+{
+    "type_options": [
+        "Instalar ascensor en edificio",
+        "Instalar ascensor en unifamiliar",
+        "Actualizar ascensor",
+        "Sustituir ascensor",
+        "Instalar salvaescaleras",
+        "Instalar montacargas",
+        "Otros trabajos de ascensores"
+    ],
+    "steps": [
+        {
+            "step_title": "¿Nª de paradas?",
+            "type": "radio",
+            "name": "¿Nª-de-paradas?2",
+            "options": [
+                "Entre 1 y 2 Paradas",
+                "Entre 3 y 4 Paradas",
+                "Entre 5 y 7 Paradas",
+                "Más de 7 Paradas",
+                "No lo sé, necesito asesoramiento"
+             ],
+            "depends_on": {
+                "work_type": ["Instalar ascensor en edificio", "Instalar ascensor en unifamiliar", "Actualizar ascensor", "Sustituir ascensor", "Instalar montacargas"]
+            },
+            "required": true
+                
+        },
+       
+        {
+            "step_title": "¿Para cuántas personas?",
+            "type": "radio",
+            "name": "person_capacity",
+            "options": [
+                "Menos de 3 Personas",
+                "Entre 3 y 6 Personas",
+                "Más de 6 Personas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar ascensor en edificio", "Instalar ascensor en unifamiliar", "Actualizar ascensor", "Sustituir ascensor"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Hay preinstalación hecha?",
+            "type": "radio",
+            "name": "preinstalación_hecha?",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar ascensor en edificio", "Instalar ascensor en unifamiliar"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Sabes las medidas del hueco para el ascensor?",
+            "type": "radio",
+            "name": "las_medidas_del_hueco ",
+            "options": [
+                "Menos de 4 m2",
+                "Entre 4 y 5 m2",
+                "Más de 5 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar ascensor en edificio"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Dónde se realizará la instalación?",
+            "type": "radio",
+            "name": "installation_location",
+            "options": [
+                "Comunidad de vecinos",
+                "Local comercial",
+                "Oficinas",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar ascensor en edificio", "Actualizar ascensor", "Sustituir ascensor"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Sabes la antigüedad del edificio?",
+            "type": "radio",
+            "name": "installation_location",
+            "options": [
+                "Menos de 15 Años",
+                "Entre 15 y 35 Años",
+                "Entre 36 y 50 Años",
+                "Más de 50 Años",
+                "No lo sé, necesito asesoramiento"
+             ],
+            "depends_on": {
+                "work_type": ["Instalar ascensor en edificio"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "services_needed",
+            "options": [
+                "Actualizar cabina",
+                "Añadir parada",
+                "Cambiar motor",
+                "Cambiar puertas",
+                "Puesta en marcha",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+           ],
+            "depends_on": {
+                "work_type": ["Actualizar ascensor"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "services_needed2",
+            "options": [
+                "Actualizar cabina",
+                "Añadir parada",
+                "Cambiar motor",
+                "Cambiar puertas",
+                "Otros"
+           ],
+            "depends_on": {
+                "work_type": ["Sustituir ascensor"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Recorrido a salvar?",
+            "type": "radio",
+            "name": "save_distance",
+            "options": [
+                "Menos de 3 m",
+                "Entre 3 y 6 m",
+                "Entre 7 y 10 m",
+                "Más de 10 m",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar salvaescaleras"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Dónde se instalará el salvaescaleras?",
+            "type": "radio",
+            "name": "save_installation_location",
+            "options": [
+                "Comunidad de vecinos",
+                "Local comercial",
+                "Vivienda individual",
+                "Oficinas",
+                "Espacio o edificio público",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar salvaescaleras"]
+            },
+            "required": true
+        },
+                {
+            "step_title": "¿Quiéres un salvaescaleras de plataforma o con silla?",
+            "type": "radio",
+            "name": "salvaescaleras_de_plataforma",
+            "options": [
+                "Con plataforma",
+                "Con silla",
+                "Elevador vertical",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar salvaescaleras"]
+            },
+            "required": true
+        },
+        
+                {
+            "step_title": "¿Marca?",
+            "type": "radio",
+            "name": "elevator_brand",
+            "options": [
+                "Eninter",
+                "Orona",
+                "Otis",
+                "Thyssen",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de ascensores"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

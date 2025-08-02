@@ -1,0 +1,107 @@
+{
+    "type_options": [
+        "Reforma cocina",
+        "Amueblar cocina",
+        "Instalar o cambiar campana extractora",
+        "Colocar o cambiar encimera",
+        "Proyecto y reforma cocina"
+    ],
+    "steps": [
+        {
+            "step_title": "Estamos renovando o construyendo uno nuevo?",
+            "type": "radio",
+            "name": "renovation_or_new_build",
+            "options": [
+                "Necesito algunas reparaciones hechas",
+                "Necesito sonstruir una nueva",
+                "La cocina esta en construccion, es necesario completar la renovacion"
+            ]
+        },
+        {
+            "step_title": "Sabes el tamano de la cocina?",
+            "type": "radio",    
+            "name": "kitchen_size",
+            "options": [
+                "Entre 3 y 4 m2",
+                "Entre 5 y 6 m2",
+                "Entre 7 y 8 m2",
+                "Mas de 8 m2",
+                "No lo se"
+            ]
+        },
+        {
+            "step_title": "¿Qué cambios haras en esta reforma?",
+            "type": "checkbox",
+            "name": "reform_changes",
+            "options": [
+                "Alicatados",
+                "Electricidad",
+                "Encimera",
+                "Fontaneria",
+                "Muebles",
+                "Pintura",
+                "Puertas",
+                "Suelo",
+                "Ventana/s",
+                "Yeso/Pladur",
+                "Otros"
+            ]
+        },
+        {
+            "step_title": "¿Necesita hacer cambios en el diseño de su cocina?",
+            "type": "radio",
+            "name": "design_changes",
+            "options": [
+                "Si",
+                "No",
+                "Necesitar consejo"
+            ]
+        },
+        {
+            "step_title": "¿Quien eres?",
+            "type": "radio",
+            "name": "client_type",
+            "options": [
+                "Soy el propietario",
+                "Alquilo piso con permiso para reformar",
+                "Estoy en la etapa de comprar una casa y quiero obtener un presupuesto"
+            ]
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Mas de 3 meses"
+            ]
+        },
+        {
+            "step_title": "Para pronosticárselo más fácil a un profesional, describe lo que necesitas",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "placeholder": "Describe lo que necesitas hacer"
+        },
+        {
+            "step_title": "Como le gustaria que le contactaramos?",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Telefono",
+                "WhatsApp"
+            ]
+        },
+        {
+            "step_title": "Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio."
+        },
+        {
+            "step_title": "Gracias por tu confianza!",
+            "type": "final",
+            "name": "thank_you"
+        }
+    ]
+}

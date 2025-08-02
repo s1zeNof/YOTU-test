@@ -1,0 +1,556 @@
+.work-card-form {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+
+#second-step-form #work_area {
+    border: none !important; /* Видаляємо рамку */
+    outline: none; /* Видаляємо фокусну рамку */
+    box-shadow: none; /* Видаляємо тіні, якщо є */
+    border-radius: 32px;
+}
+
+.profesional-second-reg #second-step-form {
+    background: #F5F5F5;
+    padding: 32px;
+    
+}
+
+#second-step-form label[for="work_area"] {
+    margin-top: 24px;
+}
+
+
+#second-step-form label[for="business_name"], label[for="client_full_name"], label[for="email"], label[for="phone"] { 
+    padding: 24px 0px 0px 24px !important;
+}
+
+#second-step-form label {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 21.78px;
+    padding-left: 24px;
+}
+
+#second-step-form input {
+    font-size: 18px;
+    border: none !important; /* Прибирає обводку */
+    outline: none; /* Прибирає обводку при фокусі */
+}
+
+
+
+.reg-profesional-acc {
+    border-radius: 68px !important;
+    margin-top: 24px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    font-size: 16px;
+    margin-bottom: 5px;
+    display: block;
+    color: #333;
+}
+.radio-group label {
+    display: flex !important;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+}
+.radio-group input[type="radio"] {
+    display: flex !important;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    position: relative;
+}
+
+.radio-group input[type="radio"]:checked {
+    border-color: #785CED;
+}
+.radio-group input[type="radio"]:checked::before {
+    background-color: #785CED;
+}
+.radio-group label span {
+    color: #333;
+    transition: color 0.2s ease-in-out;
+}
+.radio-group input[type="radio"]:checked + span {
+    color: #785CED;
+}
+.btn {
+    padding: 10px 20px;
+    background-color: #785CED;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-right: 10px;
+    transition: background-color 0.2s ease-in-out;
+}
+.btn:hover {
+    background-color: #6245c3;
+}
+input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: calc(100% - 18px);
+    margin-top: 4px;
+}
+
+
+.yotu-foto-section {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    
+        display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.yotu-autonomo-text {
+    color: #A46497;
+}
+
+.yotu-add-photo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.yotu-add-photo-box {
+    width: 196px;
+    height: 196px;
+    border: 2px dashed #A46497;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    flex-direction: column;
+    background: #F9F9F9;
+}
+
+.yotu-plus-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.yotu-photo-gallery {
+       display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 42px;
+    
+}
+
+.yotu-photo-item {
+    position: relative;
+	width: 196px !important;
+	height: 196px !important;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.yotu-photo-item img {
+	width: 196px !important;
+	height: 196px !important;
+}
+
+.yotu-portfolio-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.yotu-photo-actions {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.yotu-photo-actions .yotu-delete-photo-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #A46497;
+    font-size: 12px;
+}
+
+
+
+
+
+
+ /* Контейнер для всіх відгуків */
+        .reviews-container {
+        border-radius: 16px;
+        margin-bottom: 20px;
+        }
+
+        /* Стилі заголовка */
+        .reviews-header h3 {
+            color: #459AD4;
+            margin-bottom: 16px;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .average-rating {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .average-rating .stars {
+            display: flex;
+            gap: 4px;
+        }
+
+        .average-rating .average-score {
+            font-size: 24px;
+            font-weight: 400;
+            color: #4CAF50;
+        }
+
+        .average-rating .total-reviews {
+            font-size: 14px;
+            color: #999999;
+        }
+
+        /* Стилі індивідуального відгуку */
+        .reviews-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-top: 20px;
+            background: #F5F5F5;
+        }
+
+        .review-item {
+            display: flex !important;
+            flex-direction: row;
+            gap: 32px;
+            padding: 16px;
+            background: #FFFFFF;
+            border-radius: 8px;
+            position: relative;
+            border-radius: 16px;
+        }
+
+        .review-left {
+            width: 80px;
+            flex-shrink: 0;
+        }
+        
+        .review-left img {
+            width: 100% !important;
+            border-radius: 200px !important;
+        }
+
+        .review-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .review-middle {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .reviewer-name {
+            font-size: 24px;
+            font-weight: 600;
+            line-height: 29.05px;
+            color: #393939;
+            display: block;
+        }
+
+        .stars {
+            display: flex;
+            gap: 4px;
+            margin: 4px 0;
+        }
+        
+        
+
+        .stars .star {
+            width: 22px;
+            height: 22px;
+        }
+
+        .review-comment {
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 21px;
+            color: #54AA3F;
+        }
+
+        .review-right {
+            position: absolute;
+            bottom: 16px;
+            right: 16px;
+            font-size: 12px;
+            color: #999999;
+        }
+
+        /* Стилі зірок */
+        .star.filled path {
+            fill: #FFDE31;
+            stroke: #FFDE31;
+        }
+
+        .star.unfilled path {
+            fill: none;
+            stroke: #FFDE31;
+        }
+        
+        
+        
+        
+            /* Modal styles */
+.yotu_review-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+}
+
+.yotu_review-modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    width: 400px;
+}
+
+.yotu_review-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+
+/* Star Rating */
+.yotu_review-rating-container {
+    margin-bottom: 32px;
+}
+
+.yotu_review-star-rating {
+    display: flex;
+    gap: 8px;
+}
+
+.yotu_review-star-icon {
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    transition: fill 0.2s ease;
+}
+
+.yotu_review-star-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: #CCCCCC;
+}
+
+#yotu_review-leave-review-btn {
+    background: #fff;
+    border: 1px solid #459AD4;
+    border-radius: 68px;
+    margin-top: 8px;
+    width: 100%;
+    color: #459AD4;
+}
+
+.yotu_review-star-icon.active svg,
+.yotu_review-star-icon:hover svg,
+.yotu_review-star-icon:hover ~ .yotu_review-star-icon svg {
+    fill: #FFDE31;
+}
+
+.yotu_review-form button {
+        background-color: #459AD4 !important;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+/* Review textarea */
+.yotu_review-comment textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    height: 80px;
+    resize: none;
+}
+
+/* Submit button */
+.yotu_review-submit-review-btn {
+
+}
+
+
+.professional-profile-container {
+    dispaly: flex;
+    background-color: transparent !important;
+    align-items: flex-start !important;
+    justify-content: center;
+    gap: 24px;
+}
+
+.professional-profile-container .profile-sidebar {
+    width: 100% !important;
+    display: flex !important;
+    flex: 0.77 !important;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 16px !important;
+}
+
+.professional-profile-container .profile-content{
+    width: -webkit-fill-available;
+}
+
+
+.profile-image-container {
+    text-align: center;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+
+
+.profile-image-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.profile-image-box p {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 24px;
+}
+
+.change-photo-label {
+    color: #CE63CC;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 19.36px;
+    cursor: pointer;
+    margin: 0px;
+    text-decoration: underline;
+}
+
+
+.professional-profile-container .form-group select {
+    
+    border-radius: 8px;
+}
+
+.professional-profile-container label[for="surname"] {
+    /* Стиль для <label> з атрибутом for="surname" */
+    border-radius: 8px !important;
+}
+
+.professional-profile-container input#surname {
+    /* Стиль для <input> з id="surname" */
+    border-radius: 8px !important;
+}
+
+.professional-profile-container #company_name {
+    border-radius: 8px !important;
+}
+
+.professional-profile-elementor .select2-container .select2-selection--multiple {
+    
+    padding: 9.5px 0px !important;
+    border: none !important;
+    background: #F9F9F9 !important;
+}
+
+.professional-profile-elementor #profile_description {
+    height: 129px;
+    border-radius: 8px;
+    background: #F9F9F9;
+    border: 0px;
+}
+
+.professional-profile-elementor .save-button {
+    border: 0;
+    background: #CE63CC !important;
+    border-radius: 16px;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 29.05px;
+}
+
+
+
+    #professional-docs-form .submit-button {
+    border: 0 !important;
+    background: #CE63CC !important;
+    border-radius: 16px !important;
+    font-size: 24px !important;
+    font-weight: 400 !important;
+    line-height: 29.05px !important;
+}
+
+
+    #change-email-form .save-changes-btn {
+    border: 0 !important;
+    background: #CE63CC !important;
+    border-radius: 16px !important;
+    font-size: 24px !important;
+    font-weight: 400 !important;
+    line-height: 29.05px !important;
+}
+
+    .password-change-form .save-changes-btn {
+    border: 0 !important;
+    background: #CE63CC !important;
+    border-radius: 16px !important;
+    font-size: 24px !important;
+    font-weight: 400 !important;
+    line-height: 29.05px !important;
+}
+

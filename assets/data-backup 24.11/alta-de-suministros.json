@@ -1,0 +1,100 @@
+{
+    "type_options": [
+        "Dar de alta gas",
+        "Dar de alta luz y gas",
+        "Otros servicios de alta"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Dar de alta gas",
+                        "Dar de alta luz y gas",
+                        "Otros servicios de alta"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Tipo de suministro?",
+            "type": "radio",
+            "name": "supply_type",
+            "label": "Seleccione el tipo de suministro:",
+            "options": [
+                "Solo gas",
+                "Luz y gas",
+                "Otros"
+            ],
+            "depends_on": {
+                "service": [
+                    "Dar de alta gas",
+                    "Dar de alta luz y gas"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres activar el suministro?",
+            "type": "radio",
+            "name": "activation_timeline",
+            "label": "¿Cuándo quieres activar el suministro?",
+            "options": [
+                "Lo antes posible",
+                "En una semana",
+                "En un mes"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del servicio",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe el servicio que necesitas",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para gestionar su solicitud.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

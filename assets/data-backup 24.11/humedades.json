@@ -1,0 +1,91 @@
+
+{
+    "type_options": [
+        "Arreglar humedades"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        
+        {
+            "step_title": "Tipo de vivienda / local",
+            "type": "radio",
+            "name": "humedades_housing_type",
+            "options": [
+                "Casa unifamiliar",
+                "Comunidad de vecinos",
+                "Local comercial",
+                "Nave industrial",
+                "Oficina",
+                "Piso",
+                "Otros"
+            ]
+        },
+        {
+            "step_title": "¿Tiene fácil acceso?",
+            "type": "radio",
+            "name": "humedades_easy_access",
+            "options": [
+                "Sí, no hace falta escalera",
+                "Sí, con una escalera es suficiente",
+                "Sí, se puede montar andamio",
+                "No, son necesarios otros medios",
+                "No lo sé, necesito asesoramiento"
+            ]
+        },
+        {
+            "step_title": "¿Dónde se encuentra la humedad?",
+            "type": "checkbox",
+            "name": "humedades_humidity_location",
+            "options": [
+                "Exterior vivienda / local",
+                "Paredes",
+                "Suelo",
+                "Techo",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ]
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "humedades_work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ]
+        },
+        {
+            "step_title": "Para hacerlo más fácil a un profesional, describe lo que necesitas",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "placeholder": "Describe lo que necesitas hacer"
+        },
+        {
+            "step_title": "¿Cómo le gustaría que le contactáramos?",
+            "type": "checkbox",
+            "name": "humedades_contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ]
+        },
+        {
+            "step_title": "Su anuncio está listo para su publicación",
+            "type": "info",
+            "name": "humedades_publication_ready",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio."
+        },
+        {
+            "step_title": "Gracias por tu confianza!",
+            "type": "final",
+            "name": "humedades_thank_you"
+        }
+    ]
+}

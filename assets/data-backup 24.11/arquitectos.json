@@ -1,0 +1,129 @@
+{
+    "type_options": [
+        "Legalizar vivienda",
+        "Proyecto de rehabilitación",
+        "Proyecto de reforma",
+        "Proyecto local u oficina",
+        "Proyecto pequeña modificación estructural",
+        "Otros proyectos arquitectónicos"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Legalizar vivienda",
+                        "Proyecto de rehabilitación",
+                        "Proyecto de reforma",
+                        "Proyecto local u oficina",
+                        "Proyecto pequeña modificación estructural",
+                        "Otros proyectos arquitectónicos"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Tipo de proyecto?",
+            "type": "radio",
+            "name": "project_type",
+            "label": "Selecciona el tipo de proyecto:",
+            "options": [
+                "Rehabilitación completa",
+                "Modificación estructural",
+                "Diseño interior",
+                "Ampliación",
+                "Otros"
+            ],
+            "depends_on": {
+                "service": [
+                    "Proyecto de rehabilitación",
+                    "Proyecto de reforma",
+                    "Proyecto pequeña modificación estructural"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Superficie del proyecto?",
+            "type": "radio",
+            "name": "project_surface",
+            "label": "¿Cuál es la superficie del proyecto?",
+            "options": [
+                "Menos de 50 m²",
+                "Entre 50 y 100 m²",
+                "Más de 100 m²",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": [
+                    "Proyecto de rehabilitación",
+                    "Proyecto de reforma",
+                    "Proyecto local u oficina"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el proyecto?",
+            "type": "radio",
+            "name": "project_timeline",
+            "label": "¿Cuándo quieres realizar el proyecto?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del proyecto",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un arquitecto pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe el proyecto que necesitas realizar",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para gestionar su solicitud.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

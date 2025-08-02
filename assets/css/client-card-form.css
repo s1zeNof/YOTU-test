@@ -1,0 +1,105 @@
+/* Основний контейнер форми */
+form#client-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+/* Поле для введення */
+form#client-form input[type="text"],
+form#client-form select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+}
+
+/* Стиль для груп радіо-кнопок */
+.radio-group label {
+    display: block;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.radio-group input[type="radio"] {
+    display: none;
+}
+
+.radio-group input[type="radio"]:checked + label {
+    background-color: #f0f0ff;
+    border-color: #6a4bf8;
+    color: #6a4bf8;
+}
+
+/* Кнопки */
+form#client-form .form-button {
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0;
+    background-color: #6a4bf8;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form#client-form .form-button:hover {
+    background-color: #5032f2;
+}
+
+form#client-form .form-button-secondary {
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+form#client-form .form-button-secondary:hover {
+    background-color: #e0e0e0;
+}
+
+/* Поле поштового індексу */
+.postal-code-inputs {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.postal-code-inputs input {
+    flex: 1;
+}
+
+/* Адаптивний дизайн */
+@media (max-width: 768px) {
+    form#client-form {
+        padding: 10px;
+    }
+
+    form#client-form input[type="text"],
+    form#client-form select {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    form#client-form .form-button {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .postal-code-inputs {
+        flex-direction: column;
+    }
+}

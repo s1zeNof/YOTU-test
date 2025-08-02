@@ -1,0 +1,92 @@
+.work-card-form {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    font-size: 16px;
+    margin-bottom: 5px;
+    display: block;
+    color: #333;
+}
+.radio-group label {
+    display: flex !important;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+}
+.radio-group input[type="radio"] {
+    display: flex !important;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    position: relative;
+}
+.radio-group input[type="radio"]::before {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: transparent;
+    transition: background-color 0.2s ease-in-out;
+}
+.radio-group input[type="radio"]:checked {
+    border-color: #785CED;
+}
+.radio-group input[type="radio"]:checked::before {
+    background-color: #785CED;
+}
+.radio-group label span {
+    color: #333;
+    transition: color 0.2s ease-in-out;
+}
+.radio-group input[type="radio"]:checked + span {
+    color: #785CED;
+}
+.btn {
+    padding: 10px 20px;
+    background-color: #785CED;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-right: 10px;
+    transition: background-color 0.2s ease-in-out;
+}
+.btn:hover {
+    background-color: #6245c3;
+}
+input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: calc(100% - 18px);
+    margin-top: 4px;
+}
+
+.photo-slot {
+    width: 132px;
+    height: 132px;
+    margin: 5px;
+    display: inline-block;
+    background-size: cover;
+    background-position: center center;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+

@@ -1,0 +1,161 @@
+{
+    "type_options": [
+        "Hacer puesta a punto de jardín",
+        "Plantar césped",
+        "Césped artificial",
+        "Talar árboles",
+        "Instalar sistema de riego",
+        "Otros trabajos de jardinería",
+        "Desbrozar jardín",
+        "Otros"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Hacer puesta a punto de jardín",
+                        "Plantar césped",
+                        "Césped artificial",
+                        "Talar árboles",
+                        "Instalar sistema de riego",
+                        "Otros trabajos de jardinería",
+                        "Desbrozar jardín",
+                        "Otros"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Tipo de césped?",
+            "type": "radio",
+            "name": "grass_type",
+            "label": "¿Qué tipo de césped desea plantar?",
+            "options": [
+                "Natural",
+                "Artificial",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Plantar césped"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Superficie aproximada?",
+            "type": "radio",
+            "name": "surface_area",
+            "label": "¿Cuál es la superficie aproximada del jardín?",
+            "options": [
+                "Menos de 50 m²",
+                "Entre 50 y 100 m²",
+                "Más de 100 m²",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": [
+                    "Hacer puesta a punto de jardín",
+                    "Plantar césped",
+                    "Césped artificial",
+                    "Desbrozar jardín"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cantidad de árboles a talar?",
+            "type": "radio",
+            "name": "tree_quantity",
+            "label": "¿Cuántos árboles necesita talar?",
+            "options": [
+                "1-3 árboles",
+                "4-6 árboles",
+                "Más de 6 árboles",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Talar árboles"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de sistema de riego?",
+            "type": "radio",
+            "name": "irrigation_type",
+            "label": "¿Qué tipo de sistema de riego desea instalar?",
+            "options": [
+                "Automático",
+                "Manual",
+                "Goteo",
+                "Aspersión",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Instalar sistema de riego"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe el trabajo que necesitas realizar",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para gestionar su solicitud.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

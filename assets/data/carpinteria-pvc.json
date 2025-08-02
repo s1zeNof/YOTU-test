@@ -1,0 +1,227 @@
+{
+    "type_options": [
+        "Suministrar carpintería pvc (sin instalación)",
+        "Instalar carpintería pvc (obra nueva)",
+        "Cambiar carpintería pvc",
+        "Otros trabajos de carpintería de pvc",
+        "Instalar persiana pvc",
+        "Instalar o cambiar ventanas o puertas pvc"
+    ],
+    "steps": [
+        
+        {
+            "step_title": "¿Qué necesitas?",
+            "type": "checkbox",
+            "name": "necesitas",
+            "options": [
+                "Barandilla/s",
+                "Cancela/s",
+                "Mampara/s",
+                "Persianas",
+                "Puerta/s",
+                "Ventana/s",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Suministrar carpintería pvc (sin instalación)", "Instalar carpintería pvc (obra nueva)", "Cambiar carpintería pvc", "Otros trabajos de carpintería de pvc"] 
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántas unidades?",
+            "type": "radio",
+            "name": "unidades",
+            "options": [
+                "1 unidad",
+                "Entre 2 y 4 Unidades",
+                "Más de 4 Unidades",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Suministrar carpintería pvc (sin instalación)", "Instalar carpintería pvc (obra nueva)", "Cambiar carpintería pvc", "Instalar o cambiar ventanas o puertas pvc"] 
+            },
+            "required": true
+        },
+        
+        {
+        "step_title": "¿Medidas?",
+        "type": "text",
+        "name": "medidas_text",
+        "placeholder": "PVC",
+        "depends_on": {
+            "work_type": ["Suministrar carpintería pvc (sin instalación)"] 
+        },
+        "required": true,
+        "css_class": "text_field_card_question"
+        },
+        
+
+        
+          {
+            "step_title": "¿Con qué características?",
+            "type": "checkbox",
+            "name": "características",
+            "options": [
+                "Basculante",
+                "Con color",
+                "Corredera",
+                "Imitación madera",
+                "Oscilobatiente",
+                "Practicable",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Suministrar carpintería pvc (sin instalación)", "Instalar carpintería pvc (obra nueva)", "Cambiar carpintería pvc", "Instalar o cambiar ventanas o puertas pvc"] 
+            },
+            "required": true
+        },
+        
+         {
+            "step_title": "¿Qué servicios?",
+            "type": "checkbox",
+            "name": "servicios",
+            "options": [
+                "Adaptar",
+                "Ajustar",
+                "Instalar",
+                "Reparar",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de carpintería de pvc"] 
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda/local",
+            "type": "radio",
+            "name": "tipo_de_vivienda2",
+            "options": [
+                "Apartamento",
+                "Casa adosada",
+                "Casa unifamiliar",
+                "Comunidad vecinos",
+                "Estudio",
+                "Local comercial",
+                "Nave industrial",
+                "Oficina",
+                "Piso",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de carpintería de pvc" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántas persianas?",
+            "type": "radio",
+            "name": "persianas",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "Mas de 3",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar persiana pvc"] 
+            },
+            "required": true
+        },
+         
+        {
+            "step_title": "Tipo de persiana",
+            "type": "radio",
+            "name": "tipo_de_persiana",
+            "options": [
+                "Enrollable",
+                "Fija con lamas orientables",
+                "Mallorquina",
+                "Otra"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar persiana pvc"] 
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Quieres puertas, ventanas o ambas?",
+            "type": "radio",
+            "name": "Qué_necesita",
+            "options": [
+                "Puertas",
+                "Ventanas",
+                "Ambas"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar ventanas o puertas pvc"] 
+            },
+            "required": true
+        },
+        
+         {
+            "step_title": "Las quieres en pvc o puedes considerar otros materiales (aluminio, Madera)?",
+            "type": "radio",
+            "name": "materiales",
+            "options": [
+                "Las quiero en PVC",
+                "Puedo considerar otros materiales también"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar ventanas o puertas pvc"] 
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

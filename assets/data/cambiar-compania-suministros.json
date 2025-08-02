@@ -1,0 +1,134 @@
+{
+    "type_options": [
+        "Cambiar compañía de luz",
+        "Cambiar compañía de gas",
+        "Cambiar compañía de luz y gas"
+    
+    ],
+    "steps": [
+        
+        {
+            "step_title": "¿En qué tipo de vivienda vives?",
+            "type": "radio",
+            "name": "tipo_de_vivienda_vives",
+            "options": [
+                "Piso",
+                "Casa unifamiliar",
+                "Otros"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "¿Superfície de la vivienda?",
+            "type": "radio",
+            "name": "superfície_de_la_vivienda",
+            "options": [
+                "Menos de 50 m2",
+                "Entre 50 y 100 m2",
+                "Más de 100 m2"
+            ],
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántas personas viven en el domicilio?",
+            "type": "radio",
+            "name": "personas",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5 o mas"
+            ],
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuál es tu proveedor actual?",
+            "type": "radio",
+            "name": "proveedor_actual",
+            "options": [
+                "Todavía no tengo suministro",
+                "ENDESA",
+                "IBERDROLA",
+                "NATURGY",
+                "ENERGIA XXI",
+                "CURENERGIA",
+                "AXPO IBERIA",
+                "REPSOL",
+                "NEXUS ENERGIA",
+                "EDP ENERGIA",
+                "ALDRO ENERGIA",
+                "CEPSA",
+                "ACCIONA",
+                "OTRO"
+            ],
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuánto paga en su factura actualmente?",
+            "type": "radio",
+            "name": "¿Cuánto_paga_en_su_factura_actualmente?",
+            "options": [
+                "Menos de 50 euro",
+                "Entre 50 y 100 euro",
+                "Mas de 100 euro"
+            ],
+            "required": true
+        },
+       {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "depends_on": {
+                "work_type": ["Desratización",
+        "Fumigación o desinsectación",
+        "Desinfección",
+        "Plan de control de plagas",
+        "Tratar carcoma y/o termitas"]
+            },
+            "required": false
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

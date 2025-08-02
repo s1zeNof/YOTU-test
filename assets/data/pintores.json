@@ -1,0 +1,567 @@
+{
+    "type_options": [
+        "Pintar exterior casa",
+        "Pintar interior edificio",
+        "Pintar exterior edificio",
+        "Lacar puertas",
+        "Quitar papel o empapelar",
+        "Pintar interior de vivienda",
+        "Otros trabajos de pintura",
+        "Lacar muebles",
+        "Pintar exterior vivienda",
+        "Pintar interior de local",
+        "Pintar exterior de local"
+    ],
+    "steps": [
+        {
+            "step_title": "¿Cuanta area hay que pintar?",
+            "type": "radio",
+            "name": "painting_surface",
+            "options": [
+                "Entre 35 y 50 m2",
+                "Entre 51 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar exterior casa"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuantas plantas tiene la vivienda?",
+            "type": "radio",
+            "name": "plantas_tiene_la_vivienda1",
+            "options": [
+                "Planta baja",
+                "1 Planta",
+                "2 Plantas",
+                "Más de 2 Plantas"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar exterior casa"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿La casa es de facil acceso?",
+            "type": "radio",
+            "name": "acceso",
+            "options": [
+                "Sí, una escalera es suficiente",
+                "Sí, se puede montar andamio",
+                "No, son convenientes otros medios",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar exterior casa", "Pintar exterior edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿En qué estado están las superficies?",
+            "type": "radio",
+            "name": "están las superficies",
+            "options": [
+                "En buen estado",
+                "Es obra nueva",
+                "Necesitan bastante reparación (múltiples grietas y agujeros)",
+                "Necesitan poca reparación (algunas grietas o agujeros)",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar exterior casa", "Pintar interior edificio", "Pintar exterior edificio", "Quitar papel o empapelar", "Pintar interior de vivienda", "Pintar exterior vivienda"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas4",
+            "options": [
+                "Pintar",
+                "Pintura decorativa",
+                "Tratar humedades",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar exterior casa"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas5",
+            "options": [
+                "Pintar barandillas o similares",
+                "Pintura decorativa",
+                "Poner gotelé",
+                "Poner papel",
+                "Pintar paredes",
+                "Pintar techos",
+                "Quitar gotelé",
+                "Quitar papel",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar interior edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué superficies se pintarán?",
+            "type": "checkbox",
+            "name": "¿Qué_superficies_se_pintarán?",
+            "options": [
+                "Entrada",
+                "Escalera interior",
+                "Puertas ascensor",
+                "Rellanos",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar interior edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuanta area hay que pintar?",
+            "type": "radio",
+            "name": "area1",
+            "options": [
+                "Menos de 200 m2",
+                "Entre 200 y 350 m2",
+                "Entre 350 y 620 m2",
+                "Mas de 620 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar interior edificio", "Pintar exterior edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios necesitas6",
+            "options": [
+                "Pintar carpinteria",
+                "Pintura decorativa",
+                "Pintar paredes",
+                "Tratar humedades",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar exterior edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuantas plantas tiene el edificio?",
+            "type": "radio",
+            "name": "plantas_tiene_el_edificio",
+            "options": [
+                "Entre 1 y 2 plantas",
+                "Entre 3 y 4 plantas",
+                "Entre 5 y 7 plantas",
+                "Mas de 7 plantas"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar exterior edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántas puertas necesita lacar?",
+            "type": "radio",
+            "name": "puertas_necesita_lacar",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4 o mas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Lacar puertas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesita reparecion de puertas?",
+            "type": "radio",
+            "name": "reparecion_de_puertas",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Lacar puertas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Quieres pintar también las puertas?",
+            "type": "radio",
+            "name": "¿Quieres_pintar_también_las_puertas?",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Lacar puertas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios necesitas7",
+            "options": [
+                "Pintar carpinteria",
+                "Pintura decorativa",
+                "Pintar paredes",
+                "Pintar techos",
+                "Quitar gotelé paredes",
+                "Quitar gotelé techos",
+                "Tratar humedades",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Quitar papel o empapelar"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de construccion",
+            "type": "radio",
+            "name": "Tipo_de_construccion",
+            "options": [
+                "Casa",
+                "Local Comercial",
+                "Oficina",
+                "Piso",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Quitar papel o empapelar"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Sabes el tamano de la casa?",
+            "type": "radio",
+            "name": "el_tamano_de_la_casa?",
+            "options": [
+                "Menos de 20 m2",
+                "Entre 20 y 50 m2",
+                "Entre 50 y 100 m2",
+                "Mas de 100 m2",
+                "No lo se"
+            ],
+            "depends_on": {
+                "work_type": ["Quitar papel o empapelar", "Pintar interior de vivienda"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿En qué estancias se realizará el trabajo?",
+            "type": "checkbox",
+            "name": "estancias",
+            "options": [
+                "Bano/s",
+                "Cocina",
+                "Pasillo/s",
+                "Recibidor",
+                "Salon",
+                "Sotano",
+                "Terraza",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Quitar papel o empapelar"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Hay muebles en la habitacion?",
+            "type": "radio",
+            "name": "muebles",
+            "options": [
+                "No",
+                "Si, hay que realizar el trabajo con los muebles dentro",
+                "Si, pero se podría vaciar"
+            ],
+            "depends_on": {
+                "work_type": ["Quitar papel o empapelar", "Pintar interior de vivienda"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios necesitas8",
+            "options": [
+                "Pintar carpinteria",
+                "Pintura decorativa",
+                "Pintar paredes",
+                "Pintar techos",
+                "Poner gotele",
+                "Poner papel",
+                "Quitar gotelé",
+                "Quitar papel",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar interior de vivienda"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios necesitas9",
+            "options": [
+                "Lacar puertas o similar",
+                "Pintar pequeñas superfícies",
+                "Pintar rejas o similar",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de pintura"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántas muebles necesita lacar?",
+            "type": "radio",
+            "name": "muebles_necesita_lacar",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4 o mas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Lacar muebles"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Quieres pintar también el mueble?",
+            "type": "radio",
+            "name": "¿Quieres_pintar_también_el_mueble?",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Lacar muebles"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Se trata de muebles de interior o exterior?",
+            "type": "radio",
+            "name": "interior_o_exterior?",
+            "options": [
+                "Ambos",
+                "Exterior",
+                "Interior"
+            ],
+            "depends_on": {
+                "work_type": ["Lacar muebles"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Se trata de un trabajo de altura",
+            "type": "radio",
+            "name": "¿Se_trata_de_un_trabajo_de_altura",
+            "options": [
+                "No, son menos de 2 plantas",
+                "Si, se necesitan andamios o medios auxiliares",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar exterior vivienda"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuanta area hay que pintar?",
+            "type": "radio",
+            "name": "area_hay_que_pintar",
+            "options": [
+                "0 - 40 m2",
+                "40 - 80 m2",
+                "Mas de 80 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar interior de local", "Pintar exterior de local"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué área desea pintar?",
+            "type": "radio",
+            "name": "área_desea_pintar",
+            "options": [
+                "Paredes",
+                "Suelos",
+                "Techos",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar interior de local"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Hay que hacer reparaciones en la pared?",
+            "type": "radio",
+            "name": "reparaciones_en_la_pared",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar interior de local", "Pintar exterior de local"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Hay que pintar con los muebles dentro?",
+            "type": "radio",
+            "name": "muebles4",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar interior de local"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Se necesita instalar andamio?",
+            "type": "radio",
+            "name": "andamio",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar exterior de local"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Hay que pintar más de una planta?",
+            "type": "radio",
+            "name": "¿Hay_que_pintar_más_de_una_planta?",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar exterior de local"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "depends_on": {
+                "work_type": ["Desratización",
+        "Fumigación o desinsectación",
+        "Desinfección",
+        "Plan de control de plagas",
+        "Tratar carcoma y/o termitas"]
+            },
+            "required": false
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

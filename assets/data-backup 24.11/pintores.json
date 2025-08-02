@@ -1,0 +1,136 @@
+{
+    "type_options": [
+        "Pintar exterior casa",
+        "Pintar exterior edificio",
+        "Lacar puertas",
+        "Quitar o poner gotelé",
+        "Pintar interior de vivienda",
+        "Otros trabajos de pintura",
+        "Lacar muebles",
+        "Pintar exterior vivienda",
+        "Pintar interior de local",
+        "Pintar exterior de local",
+        "Otros servicios de pintura"
+    ],
+    "steps": [
+        {
+            "step_title": "¿Cuanta area hay que pintar?",
+            "type": "radio",
+            "name": "painting_surface",
+            "label": "¿Cuál es la superficie aproximada?",
+            "options": [
+                "Entre 35 y 50 m2",
+                "Entre 51 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2"
+            ],
+            "depends_on": {
+                "work_type": ["Pintar exterior casa", "Pintar interior edificio", "Pintar exterior edificio", "Pintar interior de local", "Pintar exterior de local"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de pintura?",
+            "type": "radio",
+            "name": "paint_type",
+            "label": "¿Qué tipo de pintura deseas utilizar?",
+            "options": [
+                "Acrílica",
+                "Vinílica",
+                "Al agua",
+                "Específica para exteriores",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": [
+                    "Pintar interior edificio",
+                    "Pintar exterior edificio",
+                    "Pintar interior de vivienda",
+                    "Pintar exterior vivienda",
+                    "Pintar interior de local",
+                    "Pintar exterior de local"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Superficie a lacar?",
+            "type": "radio",
+            "name": "lacquering_surface",
+            "label": "¿Qué tipo de superficie necesita lacado?",
+            "options": [
+                "Puertas",
+                "Muebles",
+                "Ventanas",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": [
+                    "Lacar puertas",
+                    "Lacar muebles"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Requiere eliminación o aplicación de gotelé?",
+            "type": "radio",
+            "name": "gotelé_option",
+            "label": "¿Desea quitar o poner gotelé?",
+            "options": [
+                "Quitar gotelé",
+                "Aplicar gotelé",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "service": "Quitar o poner gotelé"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe el trabajo que necesitas realizar",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para gestionar su solicitud.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

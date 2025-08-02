@@ -1,0 +1,179 @@
+{
+    "type_options": [
+        "Mudanza vivienda",
+        "Mudanza vivienda interprovincial",
+        "Mudanza vivienda internacional",
+        "Mudanza con elevador",
+        "Embalajes",
+        "Portes interprovinciales (menos de 3 bultos)"
+    ],
+    "steps": [
+       
+        {
+            "step_title": "¿Incluye la mudanza algún bulto especial?",
+            "type": "radio",
+            "name": "mudanza",
+            "options": [
+                "No, no tengo ningún bulto especial",
+                "Traslado de instrumentos musicales",
+                "Traslado de cajas fuertes",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Mudanza vivienda", "Mudanza vivienda internacional"]
+            },
+            "required": true
+        },
+        
+        
+        {
+            "step_title": "¿Incluye la mudanza algún bulto especial?",
+            "type": "radio",
+            "name": "mudanza",
+            "options": [
+                "No, no incluye ningún bulto delicado",
+                "Traslado de instrumentos musicales",
+                "Traslado de cajas fuertes",
+                "Traslado de vehiculos",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Mudanza vivienda interprovincial"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Altura de la vivienda de origen?",
+            "type": "radio",
+            "name": "altura_de_la_vivienda_de_origen",
+            "options": [
+                "Planta baja",
+                "1º piso",
+                "2º piso",
+                "3º piso",
+                "4º piso ó más",
+                "No es necesario el elevador"
+            ],
+            "depends_on": {
+                "work_type": ["Mudanza con elevador"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Altura de la vivienda de destino?",
+            "type": "radio",
+            "name": "altura_de_la_vivienda_de_destino",
+            "options": [
+                "Planta baja",
+                "1º piso",
+                "2º piso",
+                "3º piso",
+                "4º piso ó más",
+                "No es necesario el elevador"
+            ],
+            "depends_on": {
+                "work_type": ["Mudanza con elevador"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Incluye la mudanza algún bulto especial?",
+            "type": "radio",
+            "name": "bulto_especial",
+            "options": [
+                "Cristalería",
+                "Cualquier bulto delicado",
+                "Electrodomésticos",
+                "Instrumentos musicales",
+                "Muebles de gran tamaño",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Embalajes"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesitas también mudanza de los bultos?",
+            "type": "radio",
+            "name": "mudanza_de_los_bultos",
+            "options": [
+                "Si",
+                "No",
+                "No lo se"
+            ],
+            "depends_on": {
+                "work_type": ["Embalajes"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tipo de vehículo será necesario??",
+            "type": "radio",
+            "name": "tipo_de_vehículo",
+            "options": [
+                "Camion",
+                "Coche o Furgoneta",
+                "Tráiler",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Portes interprovinciales (menos de 3 bultos)"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

@@ -1,0 +1,112 @@
+{
+    "type_options": [
+        "Desratización",
+        "Fumigación o desinsectación",
+        "Desinfección",
+        "Plan de control de plagas",
+        "Tratar carcoma y/o termitas"
+    ],
+    "steps": [
+        {
+            "step_title": "Tipo de plaga",
+            "type": "radio",
+            "name": "pest_type",
+            
+            "options": [
+                "Chinches",
+                "Cucarachas",
+                "Hormigas",
+                "Pulgas",
+                "Termitas",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Desratización", "Fumigación o desinsectación", "Desinfección", "Plan de control de plagas"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Qué tipo de madera hay que tratar?",
+            "type": "checkbox",
+            "name": "wood_type_to_treat",
+            
+            "options": [
+                "Arce",
+                "Caoba",
+                "Haya",
+                "Nogal",
+                "Pino",
+                "Roble",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Tratar carcoma y/o termitas"]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Medidas de la vivienda?",
+            "type": "radio",
+            "name": "house_dimensions",
+            
+            "options": [
+                "Menos de 50 m2",
+                "De 50 a 70 m2",
+                "De 71 a 100 m2",
+                "Más de 100 m2"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Mas de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "depends_on": {
+                "work_type": ["Tratar carcoma y/o termitas"]
+            },
+            "required": false
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

@@ -1,0 +1,260 @@
+{
+    "type_options": [
+        "Reforma baño",
+        "Cambiar bañera por ducha",
+        "Instalar o cambiar mampara de baño",
+        "Adaptar baño (accesibilidad)",
+        "Esmaltar bañera",
+        "Proyecto y reforma baño",
+        "Reformar instalación fontanería"
+    ],
+    "steps": [
+        {
+            "step_title": "¿Es reforma u obra nueva?",
+            "type": "radio",
+            "name": "reforma_u_obra_nueva?",
+            "options": [
+                "Baño a reformar",
+                "Baño ya en obras",
+                "Obra nueva"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma baño", "Adaptar baño (accesibilidad)", "Proyecto y reforma baño" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Se mantiene la distribución actual del baño?",
+            "type": "radio",
+            "name": "la_distribución_actual_del_baño?",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma baño", "Proyecto y reforma baño" ]
+            },
+            "required": true
+        },
+         
+         {
+            "step_title": "¿Sabes las medidas del baño?",
+            "type": "radio",
+            "name": "las_medidas_del_baño?",
+            "options": [
+                "Entre 2 y 3 m2",
+                "Entre 4 y 5 m2",
+                "Entre 6 y 7 m2",
+                "Más de 7 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma baño", "Adaptar baño (accesibilidad)", "Proyecto y reforma baño" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué cambios se harán en esta reforma?",
+            "type": "checkbox",
+            "name": "cambios_se_harán2",
+            "options": [
+                "Alicatados",
+                "Bañera",
+                "Ducha",
+                "Electricidad",
+                "Fontanería",
+                "Mampara",
+                "Muebles",
+                "Pintura",
+                "Puerta/s",
+                "Suelos",
+                "Ventana/s",
+                "Yeso / Pladur",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma baño", "Proyecto y reforma baño"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tipo de reforma necesitas?",
+            "type": "radio",
+            "name": "tipo_de_reforma",
+            "options": [
+                "Quitar bañera y poner ducha",
+                "Quitar ducha y poner bañera",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Cambiar bañera por ducha" ]
+            },
+            "required": true
+        },
+        
+         {
+            "step_title": "¿Conoces las medidas de la mampara?",
+            "type": "radio",
+            "name": "las_medidas_de_la_mampara?",
+            "options": [
+                "Menos de 120 cm",
+                "Entre 120 y 144 cm",
+                "Más de 144 cm",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar mampara de baño" ]
+            },
+            "required": true
+        },
+        
+          {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas?",
+            "options": [
+                "Adaptar ducha",
+                "Ampliar entrada",
+                "Cambiar puerta",
+                "Cambiar sanitarios",
+                "Cambiar suelo",
+                "Instalar asideros",
+                "Quitar bañera",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Adaptar baño (accesibilidad)" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas de la bañera?",
+            "type": "radio",
+            "name": "las_medidas_de_la_bañera?",
+            "options": [
+                "Menos de 1,40 m",
+                "Entre 1,50 y 1,65 m",
+                "Más de 1,70",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Esmaltar bañera" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda/local",
+            "type": "radio",
+            "name": "tipo_de_vivienda",
+            "options": [
+                "Apartamento",
+                "Casa adosada",
+                "Casa unifamiliar",
+                "Local comercial",
+                "Nave",
+                "Oficina",
+                "Piso",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Reformar instalación fontanería" ]
+            },
+            "required": true
+        },
+        
+         {
+            "step_title": "¿Medidas de la vivienda/local?",
+            "type": "radio",
+            "name": "medidas_de_la_vivienda?",
+            "options": [
+                "Menos de 50 m2",
+                "Entre 50 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reformar instalación fontanería" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tipo de mampara?",
+            "type": "radio",
+            "name": "screen_type",
+            "options": [
+                "Mampara corredera",
+                "Mampara fija",
+                "Mampara plegable",
+                "Mampara de medidas especiales",
+                "Sin mampara"
+            ],
+            "depends_on": {
+                "work_type": ["Cambiar bañera por ducha", "Instalar o cambiar mampara de baño" ]
+            },
+            "required": true
+        },
+       
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+       {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma baño",
+        "Cambiar bañera por ducha",
+        "Instalar o cambiar mampara de baño",
+        "Adaptar baño (accesibilidad)",
+        "Esmaltar bañera",
+        "Proyecto y reforma baño",
+        "Reformar instalación fontanería"]
+            },
+            "required": false
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

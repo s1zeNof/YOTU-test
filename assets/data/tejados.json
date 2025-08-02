@@ -1,0 +1,217 @@
+{
+    "type_options": [
+        "Reforma integral tejado casa (unifamiliar)",
+        "Reforma integral tejado edificio",
+        "Pequeña reforma tejado casa (unifamiliar)",
+        "Pequeña reforma tejado edificio",
+        "Instalar panel sándwich tejado",
+        "Retelar tejado",
+        "Cambiar algunas tejas",
+        "Retirar tejados fibrocemento (uralita)"
+    ],
+    "steps": [
+       
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas",
+            "options": [
+                "Cambiar vigas",
+                "Desmontar tejado antiguo",
+                "Impermeabilizar tejado",
+                "Instalar panel sandwich",
+                "Proyectar poliuretano",
+                "Retejar tejado",
+                "Retirar fibrocemento",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma integral tejado casa (unifamiliar)", "Reforma integral tejado edificio", "Pequeña reforma tejado casa (unifamiliar)", "Pequeña reforma tejado edificio" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Tipo de tejado?",
+            "type": "radio",
+            "name": "tipo_de_tejado",
+            "options": [
+                "Cubierta a dos aguas",
+                "Cubierta a una vertiente",
+                "Cubierta con faldones",
+                "Cubierta plana",
+                "Cubierta quebrada",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma integral tejado casa (unifamiliar)", "Reforma integral tejado edificio", "Pequeña reforma tejado casa (unifamiliar)", "Pequeña reforma tejado edificio", "Instalar panel sándwich tejado"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas?",
+            "type": "radio",
+            "name": "medidas",
+            "options": [
+                "Entre 35 y 50 m2",
+                "Entre 51 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma integral tejado casa (unifamiliar)", "Reforma integral tejado edificio", "Pequeña reforma tejado casa (unifamiliar)", "Pequeña reforma tejado edificio", "Instalar panel sándwich tejado", "Retelar tejado", "Retirar tejados fibrocemento (uralita)"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántas plantas tiene la casa?",
+            "type": "radio",
+            "name": "plantas",
+            "options": [
+                "Planta baja",
+                "1 Planta",
+                "2 Plantas",
+                "Más de 2 plantas"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma integral tejado casa (unifamiliar)", "Reforma integral tejado edificio", "Pequeña reforma tejado casa (unifamiliar)", "Pequeña reforma tejado edificio", "Instalar panel sándwich tejado", "Cambiar algunas tejas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Tiene fácil acceso?",
+            "type": "radio",
+            "name": "acceso",
+            "options": [
+                "Sí, una escalera es suficiente",
+                "Sí, se puede montar andamio",
+                "No, son convenientes otros medios",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma integral tejado casa (unifamiliar)", "Reforma integral tejado edificio", "Pequeña reforma tejado casa (unifamiliar)", "Pequeña reforma tejado edificio", "Instalar panel sándwich tejado", "Retirar tejados fibrocemento (uralita)"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Tienes proyecto para le reforma?",
+            "type": "radio",
+            "name": "proyecto_para_le_reforma",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "depends_on": {
+                "work_type": ["Reforma integral tejado casa (unifamiliar)", "Reforma integral tejado edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas",
+            "options": [
+                "Cambiar vigas",
+                "Desmontar tejado antiguo",
+                "Instalar panel sandwich",
+                "Retirar fibrocemento",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar panel sándwich tejado" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas",
+            "options": [
+                "Aislar tejado",
+                "Desmontar tejado antiguo",
+                "Eliminar goteras",
+                "Tejar con tejas antiguas",
+                "Tejar con tejas nuevas",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Retelar tejado", "Cambiar algunas tejas" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Tipo de tejado?",
+            "type": "radio",
+            "name": "tipo_de_tejado",
+            "options": [
+                "Cubierta a dos aguas",
+                "Cubierta a una vertiente",
+                "Cubierta con faldones",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Retelar tejado", "Cambiar algunas tejas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

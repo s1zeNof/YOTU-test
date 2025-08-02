@@ -1,0 +1,38 @@
+[
+    { "id": "Fontaneros", "text": "Fontaneros" },
+    { "id": "Aerotermia", "text": "Aerotermia" },
+    { "id": "Electricas", "text": "Electricas" },
+    { "id": "Reformas viviendas", "text": "Reformas viviendas" },
+    { "id": "Carpinteros", "text": "Carpinteros" },
+    { "id": "Pintores", "text": "Pintores" },
+    { "id": "Cerrajeros", "text": "Cerrajeros" },
+    { "id": "Construccion casas", "text": "Construccion casas" },
+    { "id": "Jardineros", "text": "Jardineros" },
+    { "id": "Aire acondicionado", "text": "Aire acondicionado" },
+    { "id": "Albaniles", "text": "Albaniles" },
+    { "id": "Alta de suministros", "text": "Alta de suministros" },
+    { "id": "Arquitectos", "text": "Arquitectos" },
+    { "id": "Ascensores", "text": "Ascensores" },
+    { "id": "Calefaccion", "text": "Calefaccion" },
+    { "id": "Cambiar compania suministros", "text": "Cambiar compania suministros" },
+    { "id": "Carpinteria aluminio", "text": "Carpinteria aluminio" },
+    { "id": "Carpinteria PVC", "text": "Carpinteria PVC" },
+    { "id": "Control plagas", "text": "Control plagas" },
+    { "id": "Electristicas", "text": "Electristicas" },
+    { "id": "Humedades", "text": "Humedades" },
+    { "id": "Licencias", "text": "Licencias" },
+    { "id": "Limpieza", "text": "Limpieza" },
+    { "id": "Mantenemiento piscinas", "text": "Mantenemiento piscinas" },
+    { "id": "Parquetistas", "text": "Parquetistas" },
+    { "id": "Placas solares", "text": "Placas solares" },
+    { "id": "Reformas banos", "text": "Reformas banos" },
+    { "id": "Reformas cocinas", "text": "Reformas cocinas" },
+    { "id": "Reformas locales comerciales", "text": "Reformas locales comerciales" },
+    { "id": "Tejados", "text": "Tejados" },
+    { "id": "Mudanzas viviendas", "text": "Mudanzas viviendas" },
+    { "id": "Toldos", "text": "Toldos" }
+    
+    
+
+    
+]

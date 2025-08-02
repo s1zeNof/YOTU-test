@@ -1,0 +1,190 @@
+{
+    "type_options": [
+        "Instalar o cambiar carpintería madera",
+        "Reparar carpintería madera",
+        "Hacer mueble a medida",
+        "Instalar puerta de seguridad",
+        "Otros trabajos de carpintería de madera",
+        "Instalar o cambiar ventanas o puertas madera",
+        "Instalar carpintería nueva"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Instalar o cambiar carpintería madera",
+                        "Reparar carpintería madera",
+                        "Hacer mueble a medida",
+                        "Instalar puerta de seguridad",
+                        "Otros trabajos de carpintería de madera",
+                        "Instalar o cambiar ventanas o puertas madera",
+                        "Instalar carpintería nueva"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                },
+                {
+                    "type": "radio",
+                    "name": "work_type",
+                    "label": "Selecciona el tipo de trabajo que más se adapte:",
+                    "options": [
+                        "Instalación nueva",
+                        "Sustitución",
+                        "Reparación",
+                        "Mueble a medida",
+                        "Instalación de puerta de seguridad",
+                        "Otros trabajos de carpintería"
+                    ],
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Superficie de instalación o cambio?",
+            "type": "radio",
+            "name": "installation_surface",
+            "label": "¿Cuál es la superficie aproximada?",
+            "options": [
+                "Menos de 5 m²",
+                "Entre 5 y 10 m²",
+                "Más de 10 m²",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Instalar o cambiar carpintería madera",
+                    "Instalar o cambiar ventanas o puertas madera",
+                    "Instalar carpintería nueva"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Qué tipo de reparación necesita?",
+            "type": "radio",
+            "name": "repair_type",
+            "label": "¿Qué tipo de reparación necesita?",
+            "options": [
+                "Reparación de marco",
+                "Reparación de bisagras",
+                "Reparación de cristal",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Reparar carpintería madera"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Qué tipo de mueble a medida necesitas?",
+            "type": "radio",
+            "name": "furniture_type",
+            "label": "¿Qué tipo de mueble necesitas?",
+            "options": [
+                "Armario",
+                "Estantería",
+                "Mueble de cocina",
+                "Mueble de baño",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": "Hacer mueble a medida"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de puerta de seguridad?",
+            "type": "radio",
+            "name": "security_door_type",
+            "label": "¿Tipo de puerta de seguridad?",
+            "options": [
+                "Puerta acorazada",
+                "Puerta blindada",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Instalar puerta de seguridad"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuántas ventanas o puertas necesita instalar o cambiar?",
+            "type": "radio",
+            "name": "window_door_quantity",
+            "label": "¿Cuántas ventanas o puertas necesita?",
+            "options": [
+                "1-2",
+                "3-5",
+                "Más de 5",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Instalar o cambiar ventanas o puertas madera"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

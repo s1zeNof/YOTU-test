@@ -1,0 +1,163 @@
+{
+    "type_options": [
+        "Proyecto y reforma local comercial",
+        "Instalar mampara protectora",
+        "Otra reforma local comercial"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Proyecto y reforma local comercial",
+                        "Instalar mampara protectora",
+                        "Otra reforma local comercial"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                },
+                {
+                    "type": "radio",
+                    "name": "work_type",
+                    "label": "Selecciona el tipo de trabajo que más se adapte:",
+                    "options": [
+                        "Renovación completa",
+                        "Renovación parcial",
+                        "Solo proyecto",
+                        "Instalación de mobiliario",
+                        "Instalación de mampara protectora",
+                        "Otros trabajos de reforma"
+                    ],
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Superficie del local?",
+            "type": "radio",
+            "name": "local_surface",
+            "label": "¿Cuál es la superficie del local?",
+            "options": [
+                "Menos de 50 m²",
+                "Entre 50 y 100 m²",
+                "Más de 100 m²",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Renovación completa",
+                    "Renovación parcial",
+                    "Solo proyecto"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "¿Quieres incluir mobiliario?",
+            "type": "radio",
+            "name": "include_furniture",
+            "label": "¿Quieres incluir mobiliario?",
+            "options": [
+                "Sí",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Instalación de mobiliario"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de mampara protectora?",
+            "type": "radio",
+            "name": "protector_type",
+            "label": "¿Tipo de mampara protectora?",
+            "options": [
+                "Mampara de vidrio",
+                "Mampara de policarbonato",
+                "Otros materiales",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Instalar mampara protectora"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuántas mamparas necesitas?",
+            "type": "radio",
+            "name": "protector_quantity",
+            "label": "¿Cuántas mamparas necesitas?",
+            "options": [
+                "1-5 mamparas",
+                "6-10 mamparas",
+                "Más de 10 mamparas",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Instalar mampara protectora"
+            },
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

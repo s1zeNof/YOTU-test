@@ -1,0 +1,152 @@
+{
+    "type_options": [
+        "Tramitar licencias de actividad",
+        "Licencias de obra",
+        "Tramitar declaración responsable",
+        "Cédula de habitabilidad vivienda",
+        "Otras licencias"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Tramitar licencias de actividad",
+                        "Licencias de obra",
+                        "Tramitar declaración responsable",
+                        "Cédula de habitabilidad vivienda",
+                        "Otras licencias"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Tipo de actividad o construcción?",
+            "type": "radio",
+            "name": "activity_type",
+            "label": "¿Cuál es el tipo de actividad o construcción?",
+            "options": [
+                "Comercial",
+                "Industrial",
+                "Residencial",
+                "Oficinas",
+                "Otros"
+            ],
+            "depends_on": {
+                "service": "Tramitar licencias de actividad"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de licencia de obra?",
+            "type": "radio",
+            "name": "work_license_type",
+            "label": "¿Qué tipo de licencia de obra necesitas?",
+            "options": [
+                "Obra mayor",
+                "Obra menor",
+                "Reforma",
+                "Nueva construcción",
+                "Otros"
+            ],
+            "depends_on": {
+                "service": "Licencias de obra"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de declaración responsable?",
+            "type": "radio",
+            "name": "declaration_type",
+            "label": "¿Qué tipo de declaración responsable necesitas?",
+            "options": [
+                "Primera ocupación",
+                "Cambio de uso",
+                "Ampliación",
+                "Otros"
+            ],
+            "depends_on": {
+                "service": "Tramitar declaración responsable"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de cédula de habitabilidad?",
+            "type": "radio",
+            "name": "habitability_certificate_type",
+            "label": "¿Qué tipo de cédula de habitabilidad necesitas?",
+            "options": [
+                "Primera ocupación",
+                "Rehabilitación",
+                "Renovación",
+                "Otros"
+            ],
+            "depends_on": {
+                "service": "Cédula de habitabilidad vivienda"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trámite?",
+            "type": "radio",
+            "name": "timeline",
+            "label": "¿Cuándo quieres realizar el trámite?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del servicio",
+            "type": "text_and_photos",
+            "name": "service_description",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe lo que necesitas tramitar",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para tramitar tu solicitud.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

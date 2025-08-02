@@ -1,0 +1,291 @@
+{
+    "type_options": [
+        "Proyecto y construcción casa",
+        "Construir casa",
+        "Construir casa con estructura ya levantada",
+        "Construir edificio",
+        "Construir garaje",
+        "Otros trabajos de construcción"
+    ],
+    "steps": [
+        {
+            "step_title": "¿Superficie útil de la vivienda?",
+            "type": "radio",
+            "name": "superficie_útil",
+            "options": [
+                "Entre 35 y 50 m2",
+                "Entre 51 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto y construcción casa", "Construir casa"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Nº de plantas?",
+            "type": "radio",
+            "name": "plantas",
+            "options": [
+                "Planta baja",
+                "1 Planta",
+                "2 Plantas",
+                "Más de 2 plantas",
+                "No lo sé"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto y construcción casa", "Construir casa"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántas habitaciones?",
+            "type": "radio",
+            "name": "habitaciones",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5 o mas"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto y construcción casa", "Construir casa"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántos baños?",
+            "type": "radio",
+            "name": "baños",
+            "options": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5 o mas"
+            ],
+            "depends_on": {
+                "work_type": ["Proyecto y construcción casa", "Construir casa"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Tiene ya proyecto de construcción?",
+            "type": "radio",
+            "name": "proyecto_de_construcción",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Construir casa", "Construir casa con estructura ya levantadaa", "Construir edificio", "Construir garaje", "Otros trabajos de construcción"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Superficie de la nueva construcción?",
+            "type": "radio",
+            "name": "superficie_de_la_nueva_construcción?",
+            "options": [
+                "Entre 35 y 50 m2",
+                "Entre 51 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé"
+            ],
+            "depends_on": {
+                "work_type": ["Construir casa con estructura ya levantada"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tipo de construcción necesitas?",
+            "type": "radio",
+            "name": "tipo_de_construcción",
+            "options": [
+                "Construir al mismo nivel",
+                "Construcción independiente",
+                "Levantar planta",
+                "Reformar espacio existente",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Construir casa con estructura ya levantada"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Señala las estancias incluidas en el proyecto",
+            "type": "checkbox",
+            "name": "las_estancias",
+            "options": [
+                "Baño",
+                "Cocina",
+                "Garaje",
+                "Habitacion",
+                "Porche",
+                "Salon",
+                "Sotano",
+                "Terraza",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Construir casa con estructura ya levantada"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Tiene ya licencia de obra?",
+            "type": "radio",
+            "name": "licencia",
+            "options": [
+                "Sí",
+                "No"
+            ],
+            "depends_on": {
+                "work_type": ["Construir casa con estructura ya levantada"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuántos pisos quieres construir?",
+            "type": "radio",
+            "name": "pisos",
+            "options": [
+                "2 - 3 pisos",
+                "3 - 5 pisos",
+                "6 ó más pisos",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Construir edificio"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Para cuántos vehículos es el espacio?",
+            "type": "radio",
+            "name": "para_cuántos_vehículos",
+            "options": [
+                "1 vehículo",
+                "2 - 3 vehículos",
+                "4 ó más vehículos",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Construir garaje"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesita acceso para algún vehículo de grandes dimensiones?",
+            "type": "radio",
+            "name": "vehículo_de_grandes_dimensiones",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Construir garaje"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tipo de construcción necesitas?",
+            "type": "checkbox",
+            "name": "tipo_de_construcción",
+            "options": [
+                "Casa de aperos",
+                "Casa de madera",
+                "Instalación Deportiva",
+                "Porche",
+                "Otro tipo de construcción"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de construcción"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Superficie de la construcción?",
+            "type": "checkbox",
+            "name": "superficie_de_la_construcción",
+            "options": [
+                "Entre 10 y 35 m2",
+                "Entre 36 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 101 m2",
+                "No lo sé"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de construcción"]
+            },
+            "required": true
+        },
+        
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

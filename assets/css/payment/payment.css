@@ -1,0 +1,506 @@
+* {
+    font-family: 'Inter' !important;
+}
+
+#yotu-subscription-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.yotu-tabs {
+    display: flex;
+    margin-bottom: 20px;
+    box-shadow: 0px 0px 10.6px 0px #EAEAEA;
+}
+
+.yotu-tab {
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+    background-color: #f5f5f5;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    color: #999999;
+    border-radius: 8px;
+}
+
+.yotu-tab.active {
+    background-color: #78B55A;
+    color: white;
+}
+
+.yotu-tab-content {
+    display: none;
+}
+
+.yotu-tab-content.active {
+    display: block;
+}
+
+#recargas h3 {
+    color: #5F5F5F;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 29px;
+    margin-bottom: 24px;
+}
+
+#recharge-amount {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+    width: calc(100% - 120px);
+}
+
+.recarga_saldo_field {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.saldo_field_btn {
+    display: flex;
+}
+
+#yotu-recharge-amount {
+    background-color: #F5F5F5 !important;
+    width: 180px;
+}
+
+#recharge-button {
+    padding: 10px 20px;
+    background-color: #78B55A;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100px;
+}
+
+#recargas h2 {
+    text-align: center;
+    color: #CE63CC;
+    font-size: 24px;
+    margin: 40px 0 30px;
+}
+
+.subscription-plans {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.plan {
+    width: 30%;
+    background-color: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0px 0px 10.6px 0px #FFD1FECC;
+    margin-bottom: 20px;
+    position: relative;
+    margin-top: 32px;
+}
+
+.plan h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.plan p {
+    font-size: 24px;
+    color: #CE63CC;
+    margin-bottom: 10px;
+}
+
+.plan ul {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.plan li {
+    margin-bottom: 5px;
+    color: #666;
+}
+
+.subscribe-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #CE63CC;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+}
+
+.subscribe-button:hover {
+    background-color: #b857b6;
+}
+
+.plan:nth-child(2) {
+    margin-top: -0px;
+    background-color: #FFFFFF99;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+
+.plan:nth-child(2)::before {
+    content: "Más populares";
+    background-color: #CE63CC;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21px;
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+}
+
+.plan:nth-child(2) .subscribe-button {
+    background-color: #CE63CC;
+}
+
+.plan:nth-child(2) .subscribe-button:hover {
+    background-color: #b857b6;
+}
+
+#suscripciones h3 {
+    color: #78B55A;
+}
+
+
+
+/* Адаптивні стилі */
+@media screen and (max-width: 1024px) {
+    .plan {
+        width: 48%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .yotu-tabs {
+        flex-direction: column;
+    }
+
+    .yotu-tab {
+        margin-bottom: 10px;
+    }
+
+    #recharge-amount {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    #recharge-button {
+        width: 100%;
+    }
+
+    .subscription-plans {
+        flex-direction: column;
+    }
+
+    .plan {
+        width: 100%;
+    }
+
+    .plan:nth-child(2)::before {
+        top: -10px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #yotu-subscription-container {
+        padding: 10px;
+    }
+
+    .yotu-tab {
+        padding: 10px;
+    }
+
+    #recargas h2 {
+        font-size: 20px;
+    }
+
+    .plan {
+        padding: 15px;
+    }
+
+    .plan p {
+        font-size: 20px;
+    }
+}
+
+
+/*Second tab*/
+
+.active-subscription {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.subscription-details h3 {
+    color: #333;
+    margin-top: 0;
+}
+
+.subscription-details .price {
+    font-size: 24px;
+    color: #CE63CC;
+    margin-bottom: 10px;
+}
+
+.subscription-details .usage,
+.subscription-details .advertising {
+    color: #666;
+}
+
+.subscription-actions {
+    text-align: right;
+}
+
+.pause-button,
+.cancel-button {
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.pause-button {
+    background-color: #CE63CC;
+    color: white;
+}
+
+.cancel-button {
+    background-color: white;
+    color: #CE63CC;
+    border: 2px solid #CE63CC;
+}
+
+.next-payment {
+    color: #666;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+    .active-subscription {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .subscription-actions {
+        text-align: left;
+        margin-top: 20px;
+    }
+}
+
+
+/*Recarga*/
+
+#yotu-recarga-container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#yotu-recarga-container h2 {
+    text-align: center;
+    color: #CE63CC;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    padding: 24px;
+}
+
+.form-group h3 {
+    font-size: 24px;
+    font-weight: 400;
+    font-family: 'Inter';
+    color: #5F5F5F;
+}
+
+.form-group p {
+    color: #bdbdbd;
+}
+
+#saldo-amount {
+    color: #78B55A;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.form-group button[type="submit"] {
+    background-color: #CE63CC !important;
+    border-radius: 16px;
+    width: 100%;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 29px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.form-row .form-group {
+    width: 48%;
+}
+
+
+
+.service-details h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+
+
+.total .amount {
+    color: #CE63CC;
+}
+
+.pay-button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #CE63CC;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.pay-button:hover {
+    background-color: #b857b6;
+}
+
+
+
+
+
+
+
+
+#card-element {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+#card-errors {
+    color: #fa755a;
+    margin-top: 10px;
+}
+
+#yotu-plan-form{
+    display: flex;
+    gap: 24px !important;
+    flex-wrap: wrap;
+}
+
+#yotu-plan-form .form-group {
+    background-color: #FDFBFE;
+    box-shadow: 0px 0px 10.6px 0px #EAEAEA;
+    border-radius: 16px;
+    
+
+}
+
+.service-details {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.total {
+    background: #FDFBFE;
+    box-shadow: 0px 0px 10.6px 0px #EAEAEA;
+    display: flex;
+    justify-content: space-between;
+
+    
+    
+}
+
+.service-details_head {
+    background: #FDFBFE;
+    box-shadow: 0px 0px 10.6px 0px #EAEAEA;
+    padding: 24px;
+    border-radius: 16px;
+}
+
+.service-details_head ul {
+    color: #CE63CC;
+    padding-left: 35px;
+}
+
+.service-details_head h3 {
+    color: #5F5F5F;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 29px;
+}
+
+.service-details_head span {
+    color: #5F5F5F;
+    font-size: 18px !important;
+    font-weight: 600;
+    line-height: 21px;
+}
+
+.service-details .total {
+    background: #FDFBFE;
+    box-shadow: 0px 0px 10.6px 0px #EAEAEA;
+    padding: 24px;
+    border-radius: 16px;
+}
+
+.important-info p {
+    width: 310px;
+}
+
+.important-info {
+    color: #5F5F5F;
+}

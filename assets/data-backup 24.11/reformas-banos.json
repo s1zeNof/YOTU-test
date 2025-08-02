@@ -1,0 +1,186 @@
+{
+    "type_options": [
+        "Cambiar bañera por ducha",
+        "Instalar o cambiar mampara de baño",
+        "Adaptar baño (accesibilidad)",
+        "Esmaltar bañera",
+        "Proyecto y reforma baño",
+        "Reformar instalación fontanería"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "Primer paso",
+            "type": "multiple_questions",
+            "questions": [
+                {
+                    "type": "select",
+                    "name": "service",
+                    "label": "¿Qué servicio necesita?",
+                    "options": [
+                        "Cambiar bañera por ducha",
+                        "Instalar o cambiar mampara de baño",
+                        "Adaptar baño (accesibilidad)",
+                        "Esmaltar bañera",
+                        "Proyecto y reforma baño",
+                        "Reformar instalación fontanería"
+                    ]
+                },
+                {
+                    "type": "text",
+                    "name": "postal_code",
+                    "label": "Código postal:",
+                    "placeholder": "Ejemplo: 03560",
+                    "required": true
+                },
+                {
+                    "type": "radio",
+                    "name": "work_type",
+                    "label": "Selecciona el tipo de trabajo que más se adapte:",
+                    "options": [
+                        "Sustitución completa",
+                        "Reparación parcial",
+                        "Instalación nueva",
+                        "Revisión y mantenimiento",
+                        "Otros trabajos de baño"
+                    ],
+                    "required": true
+                }
+            ]
+        },
+        {
+            "step_title": "¿Superficie del baño?",
+            "type": "radio",
+            "name": "bathroom_surface",
+            "label": "¿Cuál es la superficie del baño?",
+            "options": [
+                "Menos de 3 m²",
+                "Entre 3 y 6 m²",
+                "Más de 6 m²",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": [
+                    "Proyecto y reforma baño",
+                    "Reformar instalación fontanería"
+                ]
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de ducha?",
+            "type": "radio",
+            "name": "shower_type",
+            "label": "¿Tipo de ducha?",
+            "options": [
+                "Ducha de obra",
+                "Plato de ducha prefabricado",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Cambiar bañera por ducha"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Tipo de mampara?",
+            "type": "radio",
+            "name": "screen_type",
+            "label": "¿Tipo de mampara?",
+            "options": [
+                "Mampara fija",
+                "Mampara abatible",
+                "Mampara corredera",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Instalar o cambiar mampara de baño"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Necesita adaptaciones específicas?",
+            "type": "checkbox",
+            "name": "accessibility_needs",
+            "label": "¿Necesita adaptaciones específicas?",
+            "options": [
+                "Barras de apoyo",
+                "Inodoro adaptado",
+                "Ducha accesible",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Adaptar baño (accesibilidad)"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Qué tipo de esmalte?",
+            "type": "radio",
+            "name": "enamel_type",
+            "label": "¿Qué tipo de esmalte?",
+            "options": [
+                "Esmalte acrílico",
+                "Esmalte epoxi",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": "Esmaltar bañera"
+            },
+            "required": true
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "label": "¿Cuándo quieres realizar el trabajo?",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "label": "Para que un profesional pueda ayudarte mejor, describe lo que necesitas:",
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "label": "Selecciona cómo te gustaría que te contactáramos:",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false
+        },
+        {
+            "step_title": "Finalización",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false
+        },
+        {
+            "step_title": "Gracias",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!"
+        }
+    ]
+}

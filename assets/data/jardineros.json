@@ -1,0 +1,219 @@
+{
+    "type_options": [
+        "Mantener jardín",
+        "Hacer puesta a punto de jardín",
+        "Plantar césped",
+        "Césped artificial",
+        "Talar árboles",
+        "Instalar sistema de riego",
+        "Otros trabajos de jardinería",
+        "Desbrozar jardín"
+    ],
+    "steps": [
+        
+        {
+            "step_title": "¿Dónde está situado el jardín?",
+            "type": "radio",
+            "name": "jardín",
+            "options": [
+                "Comunidad de vecinos",
+                "Local comercial",
+                "Oficina",
+                "Vivienda unifamiliar",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Mantener jardín", "Hacer puesta a punto de jardín", "Plantar césped", "Césped artificial", "Instalar sistema de riego", "Otros trabajos de jardinería", "Desbrozar jardín"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas del jardín?",
+            "type": "radio",
+            "name": "medidas_del_jardín",
+            "options": [
+                "Menos de 100 m2",
+                "Entre 100 y 200 m2",
+                "Más de 200 m2",
+                "No lo sé"
+            ],
+            "depends_on": {
+                "work_type": ["Mantener jardín", "Hacer puesta a punto de jardín", "Plantar césped", "Césped artificial", "Instalar sistema de riego", "Otros trabajos de jardinería", "Desbrozar jardín"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Quieres un nuevo diseño para el jardín?",
+            "type": "radio",
+            "name": "nuevo_diseño",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Hacer puesta a punto de jardín", "Desbrozar jardín"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesitas instalación o instalación y suministro?",
+            "type": "radio",
+            "name": "instalación",
+            "options": [
+                "Sólo instalación del césped",
+                "Instalación del césped y suministro",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Césped artificial"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Número de árboles",
+            "type": "radio",
+            "name": "número_de_árboles",
+            "options": [
+                "1 ó 2 árboles",
+                "3 ó más árboles",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Talar árboles"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Altura aproximada de los árboles",
+            "type": "radio",
+            "name": "altura_de_los_árboles",
+            "options": [
+                "1m a 5m",
+                "De 5m a 10m",
+                "Más de 10m",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Talar árboles"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Tiene fácil acceso?",
+            "type": "radio",
+            "name": "acceso",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Talar árboles"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Se trata de suelo urbano o suelo rústico?",
+            "type": "radio",
+            "name": "rústico",
+            "options": [
+                "Suelo rústico",
+                "Suelo urbano",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Talar árboles"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tipo de sistema de riego quieres?",
+            "type": "radio",
+            "name": "sistema_de_riego",
+            "options": [
+                "Automatico",
+                "Hidroponico",
+                "Microaspersión",
+                "Por aspersión",
+                "Por goteo",
+                "Por nebulización",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar sistema de riego"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Se necesitará maquinaria?",
+            "type": "radio",
+            "name": "maquinaria",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Desbrozar jardín"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

@@ -1,0 +1,70 @@
+{
+    "type_options": [
+        "Desratización",
+        "Fumigación o desinsectación",
+        "Desinfección",
+        "Plan de control de plagas",
+        "Tratar carcoma y/o termitas"
+    ],
+    "steps": [
+        {
+            "step_title": " ",
+            "type": "radio",
+            "name": "skip_step",
+            "options": [" "]
+        },
+        {
+            "step_title": "¿Qué tipo de madera hay que tratar?",
+            "type": "checkbox",
+            "name": "wood_type_to_treat",
+            "options": [
+                "Arce",
+                "Caoba",
+                "Haya",
+                "Nogal",
+                "Pino",
+                "Roble",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+                
+            ]
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Mas de 3 meses"
+            ]
+        },
+        
+        {
+            "step_title": "Para pronosticárselo más fácil a un profesional, describe lo que necesitas",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            "placeholder": "Describe lo que necesitas hacer"
+        },
+        {
+            "step_title": "Como le gustaria que le contactaramos?",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Telefono",
+                "WhatsApp"
+            ]
+        },
+        {
+            "step_title": "Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio."
+        },
+        {
+            "step_title": "Gracias por tu confianza!",
+            "type": "final",
+            "name": "thank_you"
+        }
+    ]
+}

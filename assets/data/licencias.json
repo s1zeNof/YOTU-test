@@ -1,0 +1,218 @@
+{
+    "type_options": [
+        "Tramitar licencias de apertura",
+        "Tramitar licencias de actividad",
+        "Licencias de obra",
+        "Tramitar declaración responsable",
+        "Cédula de habitabilidad vivienda"
+        
+    ],
+    "steps": [
+       
+        {
+            "step_title": "¿Medidas?",
+            "type": "radio",
+            "name": "medidas",
+            "options": [
+                "Menos de 15 m2",
+                "Entre 15 y 55 m2",
+                "Entre 56 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Tramitar licencias de apertura", "Tramitar licencias de actividad", "Licencias de obra", "Tramitar declaración responsable"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Tipo de actividad?",
+            "type": "radio",
+            "name": "tipo_de_actividad",
+            "options": [
+                "Centro deportivo",
+                "Clínica médica",
+                "Estudio tatuajes",
+                "Tienda o comercio",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Tramitar licencias de apertura", "Tramitar licencias de actividad"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesitas también una licencia de actividad?",
+            "type": "radio",
+            "name": "licencia",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Tramitar licencias de apertura", "Tramitar licencias de actividad"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesitas realizar reforma?",
+            "type": "radio",
+            "name": "reforma",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Tramitar licencias de apertura", "Tramitar licencias de actividad", "Cédula de habitabilidad vivienda"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda/local",
+            "type": "radio",
+            "name": "Tipo_de_vivienda6",
+            "options": [
+                "Apartamento",
+                "Casa Adosada",
+                "Casa Unifamiliar",
+                "Estudio",
+                "Comunidad vecinos",
+                "Nave industrial",
+                "Oficina",
+                "Piso",
+                "Local comercial",
+                "Otro"
+            ],
+            "depends_on": {
+                "work_type": ["Licencias de obra"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Tipo de actividad?",
+            "type": "radio",
+            "name": "tipo_de_actividad1",
+            "options": [
+                "Comercio",
+                "Oficina",
+                "Servicios",
+                "Otras actividades"
+            ],
+            "depends_on": {
+                "work_type": ["Tramitar declaración responsable"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas de la vivienda?",
+            "type": "radio",
+            "name": "medidas_de_la_vivienda?",
+            "options": [
+                "Menos de 25 m2",
+                "De 26 a 50 m2",
+                "De 51 a 100 m2",
+                "Más de 100 m2"
+            ],
+            "depends_on": {
+                "work_type": ["Cédula de habitabilidad vivienda"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de vivienda/local",
+            "type": "radio",
+            "name": "Tipo_de_vivienda7",
+            "options": [
+                "Apartamento",
+                "Casa Adosada",
+                "Casa Unifamiliar",
+                "Estudio",
+                "Piso",
+                "Otro"
+            ],
+            "depends_on": {
+                "work_type": ["Cédula de habitabilidad vivienda"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesitas también certificación energética?",
+            "type": "radio",
+            "name": "certificación_energética",
+            "options": [
+                "Si",
+                "No",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Cédula de habitabilidad vivienda"]
+            },
+            "required": true
+        },
+        
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trámite?",
+            "type": "radio",
+            "name": "timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        
+        {
+            "step_title": "Descripción del servicio",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "depends_on": {
+                "work_type": ["Desratización",
+        "Fumigación o desinsectación",
+        "Desinfección",
+        "Plan de control de plagas",
+        "Tratar carcoma y/o termitas"]
+            },
+            "required": false
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

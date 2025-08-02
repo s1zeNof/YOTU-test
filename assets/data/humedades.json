@@ -1,0 +1,92 @@
+
+{
+    "type_options": [
+        "Arreglar humedades"
+    ],
+    "steps": [
+        
+        {
+            "step_title": "Tipo de vivienda / local",
+            "type": "radio",
+            "name": "humedades_housing_type",
+            "options": [
+                "Casa unifamiliar",
+                "Comunidad de vecinos",
+                "Local comercial",
+                "Nave industrial",
+                "Oficina",
+                "Piso",
+                "Otros"
+            ]
+        },
+        {
+            "step_title": "¿Tiene fácil acceso?",
+            "type": "radio",
+            "name": "humedades_easy_access",
+            "options": [
+                "Sí, no hace falta escalera",
+                "Sí, con una escalera es suficiente",
+                "Sí, se puede montar andamio",
+                "No, son necesarios otros medios",
+                "No lo sé, necesito asesoramiento"
+            ]
+        },
+        {
+            "step_title": "¿Dónde se encuentra la humedad?",
+            "type": "checkbox",
+            "name": "humedades_humidity_location",
+            "options": [
+                "Exterior vivienda / local",
+                "Paredes",
+                "Suelo",
+                "Techo",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ]
+        },
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "humedades_work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ]
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

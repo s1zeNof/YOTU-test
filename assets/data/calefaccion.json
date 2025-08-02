@@ -1,0 +1,469 @@
+{
+    "type_options": [
+        "Instalar calefacción gas",
+        "Instalar calefacción gasoil",
+        "Instalar calefacción varias opciones",
+        "Instalar suelo radiante",
+        "Mantenimiento calefacción",
+        "Cambiar caldera",
+        "Instalar radiadores",
+        "Instalar o cambiar termo eléctrico",
+        "Instalar o cambiar calentador gas",
+        "Instalar caldera biomasa (pellets)",
+        "Otros trabajos de calefacción",
+        "Reparar instalación calefacción",
+        "Cambiar caldera gas",
+        "Cambiar caldera gasoil"
+    ],
+    "steps": [
+        
+        {
+            "step_title": "¿Dónde quieres hacer la instalación?",
+            "type": "radio",
+            "name": "la_instalación",
+            "options": [
+                "Casa",
+                "Comunidad de vecinos",
+                "Local comercial",
+                "Piso",
+                "Oficina",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar calefacción gas",  "Instalar calefacción gasoil", "Instalar calefacción varias opciones"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Hay preinstalación?",
+            "type": "radio",
+            "name": "preinstalación",
+            "options": [
+                "No, se trata de obra nueva",
+                "No, sin preinstalación",
+                "Sí, hay tuberías preparadas",
+                "Sí, hay instalación actualmente"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar calefacción gas",  "Instalar calefacción gasoil", "Instalar calefacción varias opciones", "Instalar suelo radiante", "Mantenimiento calefacción"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Nº de estancias?",
+            "type": "radio",
+            "name": "Nº_de_estancias",
+            "options": [
+                "1 Estancia",
+                "Entre 2 y 3 Estancias",
+                "Más de 3 Estancias",
+                "No lo sé"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar calefacción gas",  "Instalar calefacción gasoil", "Instalar calefacción varias opciones"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tipo de combustible quieres?",
+            "type": "radio",
+            "name": "tipo_de_combustible",
+            "options": [
+                "Gas Butano",
+                "Gas Natural",
+                "Gas Propano",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar calefacción gas", "Instalar o cambiar calentador gas", "Cambiar caldera gas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas de la vivienda/local?",
+            "type": "radio",
+            "name": "medidas_de_la_vivienda",
+            "options": [
+                "Menos de 50 m2",
+                "Entre 50 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar calefacción gasoil", "Instalar calefacción varias opciones", "Instalar suelo radiante" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios_necesitas",
+            "options": [
+                "Adaptar instalación de fontanería",
+                "Adaptar instalación de gas",
+                "Adaptar instalación eléctrica",
+                "Cambiar / sustituir radiadores",
+                "Instalar caldera",
+                "Mantenimiento anual",
+                "Mantenimiento calefacción",
+                "Puesta en funcionamiento",
+                "Purgar radiadores",
+                "Reparación caldera de gas",
+                "Reparación calefacción",
+                "Vaciado y llenado de circuito de calefacción",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Mantenimiento calefacción" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Dónde está instalada la calefacción?",
+            "type": "radio",
+            "name": "la_instalación",
+            "options": [
+                "Casa",
+                "Comunidad de vecinos",
+                "Estudio",
+                "Local comercial",
+                "Piso",
+                "Oficina",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Mantenimiento calefacción", "Cambiar caldera"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Medidas de la vivienda/local?",
+            "type": "radio",
+            "name": "medidas_de_la_vivienda",
+            "options": [
+                "Entre 35 y 50 m2",
+                "Entre 51 y 70 m2",
+                "Entre 71 y 100 m2",
+                "Más de 100 m2",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Mantenimiento calefacción", "Instalar caldera biomasa (pellets)" ]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Hay fácil acceso?",
+            "type": "radio",
+            "name": "fácil_acceso",
+            "options": [
+                "Si",
+                "No, se necesita escalera",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Cambiar caldera", "Cambiar caldera gas", "Cambiar caldera gasoil"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué tipo de instalación necesitas?",
+            "type": "radio",
+            "name": "tipo_de_instalación",
+            "options": [
+                "Cambiar / sustituir radiadores",
+                "Instalación completa nueva",
+                "Instalación parcial nueva",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar radiadores"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Nº de radiadores?",
+            "type": "radio",
+            "name": "Nº_de_radiadores",
+            "options": [
+                "Menos de 4 Radiadores",
+                "Entre 4 y 10 Radiadores",
+                "Más de 10 Radiadores",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar radiadores"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Instalación en:",
+            "type": "radio",
+            "name": "la_instalación",
+            "options": [
+                "Casa",
+                "Comunidad de vecinos",
+                "Estudio",
+                "Local comercial",
+                "Piso",
+                "Oficina",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar radiadores"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Tipo de caldera",
+            "type": "radio",
+            "name": "tipo_de_caldera",
+            "options": [
+                "Eléctrico",
+                "Para caldera de gas/gasoil",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar radiadores"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Te interesa alguna marca?",
+            "type": "radio",
+            "name": "marca",
+            "options": [
+                "Fondital",
+                "Ferroli",
+                "Rayco",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar radiadores", "Instalar o cambiar termo eléctrico", "Instalar o cambiar calentador gas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios necesitas",
+            "options": [
+                "Cambiar instalación termo existente",
+                "Condenar instalación gas",
+                "Desmontar termo antiguo",
+                "Hacer instalación nueva",
+                "Retirar termo antiguo",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar termo eléctrico"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿De cuántos litros?",
+            "type": "radio",
+            "name": "cuántos_litros",
+            "options": [
+                "Menos de 50 L",
+                "Entre 50 y 100 L",
+                "Más de 100 L",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar termo eléctrico"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Necesitas algunas medidas aproximadas?",
+            "type": "radio",
+            "name": "medidas_aproximadas",
+            "options": [
+                "Menos de 60 cm de alto",
+                "Entre 60 y 80 cm de alto",
+                "Entre 60 y 80 cm de alto",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar termo eléctrico"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios necesitas",
+            "options": [
+                "Cambiar instalación termo existente",
+                "Desmontar termo antiguo",
+                "Hacer instalación nueva",
+                "Retirar termo antiguo",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar calentador gas"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Instalación en:",
+            "type": "radio",
+            "name": "la_instalación",
+            "options": [
+                "Casa",
+                "Estudio",
+                "Piso",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar o cambiar calentador gas", "Instalar caldera biomasa (pellets)"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios necesitas",
+            "options": [
+                "Calefactar vivienda",
+                "Generar agua caliente sanitaria",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar caldera biomasa (pellets)"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Hay preinstalación?",
+            "type": "radio",
+            "name": "preinstalación",
+            "options": [
+                "No, se trata de obra nueva",
+                "No, sin preinstalación",
+                "Sí, hay instalación de calefacción",
+                "Sí, hay preinstalación",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Instalar caldera biomasa (pellets)"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Qué servicios necesitas?",
+            "type": "checkbox",
+            "name": "servicios necesitas",
+            "options": [
+                "Adaptar instalación eléctrica",
+                "Adaptar instalación fontanería",
+                "Adaptar instalación gas",
+                "Cambio de llave y detentor de escuadra",
+                "Cambiar / sustituir radiadores",
+                "Purgar radiadores",
+                "Reparación caldera de gas",
+                "Reparación calefacción",
+                "Reparar radiadores",
+                "Reparar termo eléctrico",
+                "Vaciar / llenar circuito de calefacción",
+                "Otros",
+                "No lo sé, necesito asesoramiento"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de calefacción"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "Instalación en:",
+            "type": "radio",
+            "name": "la_instalación",
+            "options": [
+                "Casa",
+                "Estudio",
+                "Local comercial",
+                "Nave industrial",
+                "Oficina",
+                "Piso",
+                "Otros"
+            ],
+            "depends_on": {
+                "work_type": ["Otros trabajos de calefacción", "Cambiar caldera gas", "Cambiar caldera gasoil"]
+            },
+            "required": true
+        },
+        
+        {
+            "step_title": "¿Cuándo quieres realizar el trabajo?",
+            "type": "radio",
+            "name": "work_timeline",
+            "options": [
+                "Lo antes posible",
+                "De 1 a 3 meses",
+                "Más de 3 meses"
+            ],
+            "required": true
+        },
+        {
+            "step_title": "Descripción del trabajo",
+            "type": "text_and_photos",
+            "name": "description_and_photos",
+            
+            "placeholder": "Describe lo que necesitas hacer",
+            "required": true
+        },
+        {
+            "step_title": "Métodos de contacto",
+            "type": "checkbox",
+            "name": "contact_methods",
+            "options": [
+                "Email",
+                "Teléfono",
+                "WhatsApp"
+            ],
+            "required": false,
+            "css_class": "step-contact-methods"
+        },
+        {
+            "step_title": "Finalización. Su anuncio esta listo para su publicacion",
+            "type": "info",
+            "message": "Hemos recibido toda la información necesaria para publicar su anuncio.",
+            "required": false,
+            "css_class": "final-card-message"
+        },
+        {
+            "step_title": "Gracias por tu confianza! \nSu solicitud ha sido publicada exitosamente.",
+            "type": "final",
+            "name": "thank_you",
+            "message": "Gracias por tu confianza!",
+            "css_class": "final-card-message"
+        }
+    ]
+}

@@ -1,0 +1,116 @@
+.yotu-registration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f3f4f6;
+}
+
+.yotu-accede {
+    padding: 32px;
+}
+
+.yotu-registration-image img {
+    /*max-width: 100px;*/
+    margin-right: 20px;
+}
+/*
+.yotu-registration-form {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}*/
+h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+.form-group {
+    margin-bottom: 1rem;
+}
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.25rem;
+}
+.submit-btn {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #10b981;
+    color: white;
+    border: none;
+    border-radius: 0.25rem;
+    cursor: pointer;
+}
+.submit-btn:hover {
+    background-color: #059669;
+}
+#social-login {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+.social-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+.social-button {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 4px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+.login-link {
+    text-align: center;
+    margin-top: 1rem;
+}
+.login-link a {
+    color: #10b981;
+    text-decoration: none;
+}
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+.remember-session-class {
+    
+    display: flex;
+    align-items: baseline;
+}
+
+#remember_session  {
+    width: auto !important;
+}
+
+.submit-remember {
+    display: flex;
+    align-items: baseline;
+}
+
+.submit-remember button {
+    width: 172px;
+    border-radius: 68px;
+    padding: 8px 32px;
+    height: auto;
+}
+
+
+button[type="submit"] {
+    background-color: #78B55A !important;
+}
+
+
+.yotu-email {
+    border: 0 !important;
+    background-color: #FFF;
+}
